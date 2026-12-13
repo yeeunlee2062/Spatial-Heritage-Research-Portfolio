@@ -1,0 +1,124 @@
+# TSE-U benchmark configuration. Every value here was fixed before the test split was run.
+# Distances are in metres unless the key ends in _mm or _deg.
+version: "1.0.0"
+
+geometry:
+  npz: data/sample/magoksa_scan_geometry.npz
+  source_repository: https://github.com/yeeunlee2062/HBIM_3D_visualization
+  source_commit: 61cdaad13c79a6aa9e7dbf3a742d93929cd84de0
+  source_file: blender/pagoda_detailed.blend
+  source_sha256: 64637d5316c258064b5b08a6f329c93ce69a8a75e24dbdd982fa8fbfaa75978f
+  export_script: blender/export_scan_geometry.py
+  export_cell_m: 0.01
+  main_face_max_angle_deg: 15
+  unit_check:                       # one model dimension compared with the report it came from
+    object_prefix: MGP_GB__         # ground stone, all face-pieces
+    axis: x
+    report_mm: 2307.75              # R2016 p.122, four-face mean width
+    tolerance_mm: 1.0
+  expected_face_piece_records: 122  # damage rows of the 2016 report (survey_records.json)
+
+selection:                          # fixed rule, not tuned on results
+  targets: [B1, B2, B3, B4, B5, R1, R2, R3, R4, R5]
+  holdout: [UBD]
+  stable: [GB, LBF, LBD, LBC, UBC, BS1, BS2]
+  min_main_face_visible_m2: 0.05
+
+sampling:
+  density_full_per_m2: 20000        # about 7 mm spacing; "density 1.0" in the splits
+
+perturbation:                       # rigid pose error applied to epoch 1 before registration
+  translation_mm: 10.0
+  rotation_deg: 0.2
+
+registration:
+  methods: [point_to_point, point_to_plane]
+  masks: [all, stable]
+  voxel_m: 0.02
+  normal_k: 12
+  max_corr_m: 0.05
+  max_iter: 60
+  tol_rot_rad: 1.0e-7
+  tol_trans_m: 1.0e-6
+  bootstrap_draws: 200
+  bootstrap_block_m: 0.4
+  min_correspondences: 500
+
+estimation:
+  core_spacing_m: 0.05
+  normal_radius_m: 0.04
+  max_curvature: 0.05              # added after the sanity split (edge clipping on roof eaves)
+  max_normal_deviation_deg: 15     # added after the sanity split (mixed normals on thin eave strips)
+  cyl_radius_m: 0.025
+  cyl_half_length_m: 0.05
+  min_points_per_epoch: 5
+  min_valid_cores: 5
+
+decision:
+  fixed_threshold_mm: 5.0
+  z: 1.96
+  z_power80: 0.842
+  target_fpr: 0.05
+  primary: {method: point_to_plane, mask: stable, rule: calibrated_uncertainty}
+
+splits:
+  sanity:
+    seeds: [0, 3]
+    station: SE
+    cases:
+      - {name: identity, noise_mm: 0.0, density: 1.0, occlusion: 0.0, shift_mm: 0, perturb: false}
+      - {name: known_transform, noise_mm: 0.0, density: 1.0, occlusion: 0.0, shift_mm: 0, perturb: true}
+      - {name: known_shift, noise_mm: 0.0, density: 1.0, occlusion: 0.0, shift_mm: 10, perturb: false}
+  pilot:                            # calibration only: null pairs, never used for test metrics
+    seeds: [1000, 1010]
+    station: SE
+    shift_mm: [0]
+    noise_mm: [0.5, 2.0, 5.0]
+    density: [1.0, 0.5]
+    occlusion: [0.0, 0.3]
+  test:                             # experiment A, 5 x 3 x 2 x 2 x 10 = 600 pairs
+    seeds: [2000, 2010]
+    station: SE
+    shift_mm: [0, 2, 5, 10, 20]
+    noise_mm: [0.5, 2.0, 5.0]
+    density: [1.0, 0.5]
+    occlusion: [0.0, 0.3]
+  null200:                          # main null condition with 200 independent seeds
+    seeds: [3000, 3200]
+    station: SE
+    shift_mm: [0]
+    noise_mm: [2.0]
+    density: [1.0]
+    occlusion: [0.0]
+    methods: [point_to_plane]
+  b1:                               # experiment B1: direction and view geometry, 2 x 3 x 2 x 10 = 120 pairs
+    seeds: [4000, 4010]
+    stations: [S, SE]
+    shift_mm: [5, 10]
+    directions: [normal, tangent, oblique]
+    noise_mm: [2.0]
+    density: [1.0]
+    occlusion: [0.0]
+    methods: [point_to_plane]
+  b1_null:                          # 10 null pairs per view for B1
+    seeds: [4100, 4110]
+    stations: [S, SE]
+    shift_mm: [0]
+    directions: [normal]
+    noise_mm: [2.0]
+    density: [1.0]
+    occlusion: [0.0]
+    methods: [point_to_plane]
+  b2:                               # experiment B2: neighbourhood scale, core-point level
+    seeds: [5000, 5010]
+    station: SE
+    shift_mm: [0, 2, 5]
+    scenario: [rigid, recess]
+    recess_radius_m: 0.04
+    recess_depth_mm: 5.0
+    radii_m: [0.01, 0.025, 0.05, 0.1]
+    noise_mm: [2.0]
+    density: [1.0]
+    occlusion: [0.0]
+    methods: [point_to_plane]
+    masks: [stable]
