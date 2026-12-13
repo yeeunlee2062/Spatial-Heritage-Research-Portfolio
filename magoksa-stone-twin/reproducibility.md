@@ -2,21 +2,31 @@
 
 ## Source repository and commits
 
-| What | Repository | Commit |
-|---|---|---|
-| Explorer, pipeline, records and graph as deployed | [HBIM_3D_visualization](https://github.com/yeeunlee2062/HBIM_3D_visualization) | `61cdaad` |
-| Method audit: pre-survey window, surface-level analysis, crosswalk, evidence status, tests | same repository, branch `method-audit-p0` | `b92696f` |
+The code, transcribed records, models, exposure series and graph are kept in the author's private repository, HBIM_3D_visualization, and are available on request. The commits below identify the versions behind the case study.
 
-The explorer at [magoksa-pagoda-twin.netlify.app](https://magoksa-pagoda-twin.netlify.app/) is built from `61cdaad`. The explorer was not regenerated in the audit. Its condition-space view still shows the stone-level correlation with the 1991–2020 climate normals, which the repository README now describes as descriptive only. The inferential results quoted in the case study come from `b92696f`.
+| What | Commit |
+|---|---|
+| Explorer, pipeline, records and graph as deployed | `61cdaad` |
+| Method audit: pre-survey window, surface-level analysis, crosswalk, evidence status, tests (branch `method-audit-p0`) | `b92696f` |
 
-## Environment
+## What can be checked from public files
+
+- **Survey values and exposure.** The values used by TSE-U are in [magoksa_records_extract.json](../time-space-evidence/tse-u/data/sample/magoksa_records_extract.json): damage shares for the 122 face-pieces, the storey offsets and the five source conflicts, each cited to its report and page, and the modelled 1991–2015 exposure of the 101 surfaces.
+- **Geometry.** The exported presentation model is in [magoksa_scan_geometry.npz](../time-space-evidence/tse-u/data/sample/magoksa_scan_geometry.npz), with its units, identifiers and hash in [geometry_manifest.json](../time-space-evidence/tse-u/data/geometry_manifest.json).
+- **Not checkable.** The correlation analysis, the sensitivity runs and the 17 tests need the private repository.
+
+The explorer at [magoksa-pagoda-twin.netlify.app](https://magoksa-pagoda-twin.netlify.app/) is built from `61cdaad`. The explorer was not regenerated in the audit. Its condition-space view still shows the stone-level correlation with the 1991–2020 climate normals, which the README of the private repository now describes as descriptive only. The inferential results quoted in the case study come from `b92696f`.
+
+## Running the analyses (with access to the private repository)
+
+### Environment
 
 - Python 3.9 or later with the pinned packages in `src/requirements.txt` (numpy 2.0.2, pandas 2.3.3, rdflib 7.6.0, pyshacl 0.40.2, Pillow 11.3.0).
 - Blender 5.3, run headless, for the `blender_*.py` scripts only.
 
 Every Python step runs from the repository root in isolated mode (`python -I`).
 
-## Results quoted in the case study
+### Results quoted in the case study
 
 ```bash
 git checkout b92696f
@@ -42,5 +52,5 @@ The figure [media/surface_analysis.png](media/surface_analysis.png) is drawn fro
 ## Data and rights
 
 - **Survey reports.** Values are transcribed from the published reports and cited to document and page. No drawings, maps or photographs from the reports are reproduced.
-- **Climate data.** ERA5 hourly reanalysis (Copernicus Climate Change Service), obtained through the Open-Meteo API under CC BY 4.0. The responses used are stored in `data/raw/era5_hourly/`.
+- **Climate data.** ERA5 hourly reanalysis (Copernicus Climate Change Service), obtained through the Open-Meteo API under CC BY 4.0. The responses used are stored in `data/raw/era5_hourly/` of the private repository.
 - **Restricted data.** No restricted or partner data are used.

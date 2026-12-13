@@ -12,7 +12,7 @@ TSE-U asks when a change between two scans of a stone element can be claimed, an
 
 ## Method
 
-- **Reference geometry.** The scene is the Blender model of the Magoksa twin: 122 stone face-pieces, in metres, at commit 61cdaad of [HBIM_3D_visualization](https://github.com/yeeunlee2062/HBIM_3D_visualization). It was exported with [blender/export_scan_geometry.py](blender/export_scan_geometry.py) and checked for units, identifiers and hash ([data/geometry_manifest.json](data/geometry_manifest.json)).
+- **Reference geometry.** The scene is the Blender model of the Magoksa twin: 122 stone face-pieces, in metres, at commit 61cdaad of the author's private HBIM_3D_visualization repository. The exported geometry is included in [data/sample/](data/sample/), so the benchmark runs without access to that repository. It was exported with [blender/export_scan_geometry.py](blender/export_scan_geometry.py) and checked for units, identifiers and hash ([data/geometry_manifest.json](data/geometry_manifest.json)).
 - **Visibility.** Two stations, south-east and south, cast one ray per 1 cm surface cell; 42 million rays in total.
 - **Epochs.** The two epochs are sampled independently from the visible cells, so no point is shared between them.
 - **Changes and conditions.**

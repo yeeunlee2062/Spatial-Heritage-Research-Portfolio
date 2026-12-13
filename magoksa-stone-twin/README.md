@@ -1,6 +1,6 @@
 # Magoksa stone pagoda: a per-stone condition model built from published surveys
 
-[Open the explorer](https://magoksa-pagoda-twin.netlify.app/) | [Implementation](https://github.com/yeeunlee2062/HBIM_3D_visualization) | [Reproducibility](reproducibility.md)
+[Open the explorer](https://magoksa-pagoda-twin.netlify.app/) | [Reproducibility](reproducibility.md)
 
 ## Research problem
 

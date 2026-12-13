@@ -1,6 +1,6 @@
 """Case-study figures drawn from the published data of the source repositories.
 
-  python tools/make_case_figures.py --hbim <HBIM_3D_visualization checkout at b92696f>
+  python tools/make_case_figures.py --hbim <HBIM_3D_visualization checkout at b92696f (private repository)>
                                     --dhp <Digital-Heritage-Portfolio checkout at 79c706a>
 
 Writes magoksa-stone-twin/media/surface_analysis.png from data/compare_pre2016.json and
