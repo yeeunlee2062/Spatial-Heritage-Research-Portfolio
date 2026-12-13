@@ -9,7 +9,7 @@ Setup:
 - Run log: [run_manifest.json](run_manifest.json).
 - Thresholds and the factor k were fixed on the pilot split (120 pairs). The test split was evaluated once and not used to recalibrate.
 
-**Primary configuration:** point-to-plane ICP on the stable controls, with the calibrated rule k·u. Its numbers below are for 2 mm noise unless stated otherwise.
+**Primary configuration:** point-to-plane ICP on the stable controls, with the calibrated rule k × u. Its numbers below are for 2 mm noise unless stated otherwise.
 
 ## 1. Success criteria of the protocol
 
@@ -17,8 +17,8 @@ Setup:
 |---|---|
 | 1. Sanity: identity and known transform recover the pose; a 10 mm shift is recovered within 0.5 mm without noise | **Met for point-to-plane, missed for point-to-point.** Identity: error ≤ 0.05 mm (median) for all variants. Known shift, stable controls: median error 0.04 mm, maximum 0.16 mm. Known transform, point-to-plane: rotation error ≤ 0.01°, error at targets ≤ 1.13 mm. Point-to-point on stable controls leaves a 0.33° twist and up to 17 mm at the targets ([sanity_checks.csv](sanity_checks.csv)). |
 | 2. Two methods, two masks, four rules on the same pairs | **Met.** 600 test pairs × 4 registrations × 26 elements = 62,400 element rows. |
-| 3. FPR of the uncertainty rules with intervals, against the nominal 5 % | **Reported; the nominal rule fails.** 1.96·u gives 58.4 % false positives on 200 null pairs (95 % CI 54.5–62.3). The calibrated k·u gives 1.65 % (0.83–2.58), which is conservative at 2 mm noise. At 5 mm noise it gives 8.0 % (4.8–11.4) in the test split, above the nominal 5 %. |
-| 4. Performance by magnitude and observation quality, with failures | **Met.** [detection_metrics.csv](detection_metrics.csv), [displacement_metrics_by_condition.csv](displacement_metrics_by_condition.csv) and [failure_cases.csv](failure_cases.csv). The failure list keeps 7,138 primary rows whose error exceeds 3·u and 268 abstentions. |
+| 3. FPR of the uncertainty rules with intervals, against the nominal 5 % | **Reported; the nominal rule fails.** 1.96 × u gives 58.4 % false positives on 200 null pairs (95 % CI 54.5–62.3). The calibrated k × u gives 1.65 % (0.83–2.58), which is conservative at 2 mm noise. At 5 mm noise it gives 8.0 % (4.8–11.4) in the test split, above the nominal 5 %. |
+| 4. Performance by magnitude and observation quality, with failures | **Met.** [detection_metrics.csv](detection_metrics.csv), [displacement_metrics_by_condition.csv](displacement_metrics_by_condition.csv) and [failure_cases.csv](failure_cases.csv). The failure list keeps 7,138 primary rows whose error exceeds 3 × u and 268 abstentions. |
 | 5. SHACL conformance and provenance paths | **Met for the exported subset.** 6,132 triples and 156 assessments; the six competency questions return answers ([cq_results.json](cq_results.json)). Conformance shows structure, not accuracy. |
 
 ## 2. Registration (RQ1)
@@ -42,7 +42,7 @@ Setup:
 
 **Targets, primary configuration**
 
-| Noise | Bias | MAE | RMSE | u (median) | Coverage of ±1.96·u | Coverage of ±k·u |
+| Noise | Bias | MAE | RMSE | u (median) | Coverage of ±1.96 × u | Coverage of ±k × u |
 |---|---|---|---|---|---|---|
 | 0.5 mm | +0.32 to +0.37 mm | 0.34–0.37 mm | 0.41–0.44 mm | 0.12 mm | 21–31 % | 100 % |
 | 2 mm | +0.36 to +0.54 mm | 0.60–0.73 mm | 0.76–0.91 mm | 0.25 mm | 41–51 % | 99.4–100 % |
@@ -66,12 +66,12 @@ The block bootstrap estimates the variance of the pose, not this systematic tilt
 |---|---|---|---|---|
 | fixed 5 mm | 0 / 0 / 2.8 % | 0 / 0 / 16 % | 95 / 75 / 55 % | 99 / 99 / 96 % |
 | fixed 3.44 mm (pilot 5 % FPR) | 0 / 0 / 7.0 % | 0 / 11 / 36 % | 99.5 / 99.8 / 74 % | 99 / 99 / 98 % |
-| 1.96·u (nominal LoD95) | 76 / 43 / 62 % | 99 / 99 / 77 % | 99.5 / 99.8 / 94 % | 99 / 99 / 99 % |
-| k·u, k from pilot nulls | 0 / 0.05 / 8.0 % | 98 / 63 / 36 % | 99.5 / 99.2 / 67 % | 99 / 99 / 95 % |
+| 1.96 × u (nominal LoD95) | 76 / 43 / 62 % | 99 / 99 / 77 % | 99.5 / 99.8 / 94 % | 99 / 99 / 99 % |
+| k × u, k from pilot nulls | 0 / 0.05 / 8.0 % | 98 / 63 / 36 % | 99.5 / 99.2 / 67 % | 99 / 99 / 95 % |
 
 Rates are per element; detection is over the changed targets, and false positives are counted on elements that did not change.
 
-- **k·u against the fixed thresholds.** At comparable false-positive rates, k·u detects more 2 mm changes than either fixed threshold at 0.5 and 2 mm noise. At 5 mm noise it gives no gain over the fixed 3.44 mm threshold.
+- **k × u against the fixed thresholds.** At comparable false-positive rates, k × u detects more 2 mm changes than either fixed threshold at 0.5 and 2 mm noise. At 5 mm noise it gives no gain over the fixed 3.44 mm threshold.
 - **Calibration across noise levels.** One k was calibrated over all noise levels. It is conservative at low noise and too permissive at 5 mm. A k per noise level would need the noise to be known or estimated, which the protocol did not include.
 - **Abstention.** About 3 % of rows are "insufficient observation" (too few valid cores), and they are counted in every denominator.
 
@@ -95,7 +95,7 @@ A stone that slides 10 mm along its face is therefore reported as "not detected"
 | 100 mm | 100 % | 0.90 mm | 0.92 mm |
 
 - **Trade-off.** Larger neighbourhoods lower the detection limit until about 50 mm. They also smooth a local recess away, and beyond 50 mm the limit rises again.
-- **Core level.** At this level, 1.96·u flags 13–31 % of unchanged cores, consistent with the underestimated u above.
+- **Core level.** At this level, 1.96 × u flags 13–31 % of unchanged cores, consistent with the underestimated u above.
 
 ## 5. Claim validity (RQ3)
 

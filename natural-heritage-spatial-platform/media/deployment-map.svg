@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title>What is deployed where: the specimen data model and database, the AINR platform, the three NHIV editions linked from it, and the separately deployed NEXUS prototype</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666666"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f47230"/>
+    </marker>
+  </defs>
+  <rect width="960" height="350" fill="#ffffff"/>
+  <g font-size="12" fill="#191919">
+    <rect x="20" y="110" width="250" height="110" rx="8" fill="#191919"/>
+    <text x="36" y="138" font-weight="600" fill="#ffffff" font-size="13">Specimen data model</text>
+    <text x="36" y="158" fill="#e7e7e7">and database</text>
+    <text x="36" y="184" fill="#e7e7e7">3,685 records from seven</text>
+    <text x="36" y="202" fill="#e7e7e7">institutions; 3D items mostly GLB</text>
+
+    <rect x="345" y="30" width="290" height="110" rx="6" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+    <text x="360" y="54" font-weight="600">AINR platform (deployed)</text>
+    <text x="360" y="76">3D specimen collection and</text>
+    <text x="360" y="94">specimen pages from the database;</text>
+    <text x="360" y="112">a map page that links to the</text>
+    <text x="360" y="130">three NHIV editions</text>
+
+    <rect x="345" y="200" width="290" height="96" rx="6" fill="#f5f7fa" stroke="#c2c2c2"/>
+    <text x="360" y="224" font-weight="600">NEXUS (research prototype)</text>
+    <text x="360" y="246">deployed separately; knowledge graph</text>
+    <text x="360" y="264">of the crane case (2,910 nodes) and</text>
+    <text x="360" y="282">profile-weighted recommendation</text>
+
+    <rect x="700" y="30" width="240" height="110" rx="6" fill="#f5f7fa" stroke="#c2c2c2"/>
+    <text x="716" y="54" font-weight="600">NHIV editions (prototypes)</text>
+    <text x="716" y="76">three static map narratives,</text>
+    <text x="716" y="94">deployed separately; specimen</text>
+    <text x="716" y="112">models copied in, public</text>
+    <text x="716" y="130">occurrence and tracking data</text>
+  </g>
+  <g stroke="#666666" stroke-width="1.4" fill="none">
+    <path d="M271,140 C305,140 310,85 343,85" marker-end="url(#a)"/>
+    <path d="M271,190 C305,190 310,255 343,255" marker-end="url(#a)"/>
+  </g>
+  <g stroke="#f47230" stroke-width="1.4" fill="none" stroke-dasharray="5 4">
+    <line x1="636" y1="72" x2="698" y2="72" marker-end="url(#b)"/>
+    <line x1="698" y1="104" x2="636" y2="104" marker-end="url(#b)"/>
+  </g>
+  <text x="667" y="64" font-size="11" fill="#f47230" text-anchor="middle">link</text>
+  <text x="667" y="122" font-size="11" fill="#f47230" text-anchor="middle">link</text>
+  <text x="282" y="100" font-size="11" fill="#666666">data</text>
+  <text x="276" y="286" font-size="11" fill="#666666">data model</text>
+  <line x1="20" y1="322" x2="940" y2="322" stroke="#e7e7e7"/>
+  <text x="20" y="341" font-size="12" fill="#444444">Solid: draws on the data. Dashed: hyperlink only (pages open each other; no shared code or live data connection).</text>
+</svg>

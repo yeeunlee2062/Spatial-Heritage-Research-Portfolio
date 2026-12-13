@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title>Integration of three representations into one scene: the documented spatial and temporal transformations</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666666"/>
+    </marker>
+  </defs>
+  <rect width="960" height="360" fill="#ffffff"/>
+  <g font-size="12" fill="#666666" font-weight="600">
+    <text x="20" y="24">SOURCE REPRESENTATION</text>
+    <text x="350" y="24">DOCUMENTED TRANSFORMATION</text>
+    <text x="700" y="24">SHARED SCENE</text>
+  </g>
+  <g font-size="12" fill="#191919">
+    <rect x="20" y="38" width="300" height="74" rx="6" fill="#f5f7fa" stroke="#c2c2c2"/>
+    <text x="32" y="60" font-weight="600">Weaving hall</text>
+    <text x="32" y="80">3D Gaussian Splatting reconstruction</text>
+    <text x="32" y="98">.splat, 37.8 MB</text>
+
+    <rect x="20" y="128" width="300" height="92" rx="6" fill="#eaf2fd" stroke="#257de0"/>
+    <text x="32" y="150" font-weight="600">Weaving performance</text>
+    <text x="32" y="170">volumetric mesh sequence, 32 cameras</text>
+    <text x="32" y="188">1,603 frames at 60 fps (26.7 s)</text>
+    <text x="32" y="206">metres, +Y up, scale not corrected</text>
+
+    <rect x="20" y="236" width="300" height="74" rx="6" fill="#f5f7fa" stroke="#c2c2c2"/>
+    <text x="32" y="258" font-weight="600">Loom</text>
+    <text x="32" y="278">two glTF models, with and without warp</text>
+    <text x="32" y="296">from the same calibration session</text>
+
+    <rect x="350" y="48" width="310" height="54" rx="6" fill="#ffffff" stroke="#c2c2c2" stroke-dasharray="4 3"/>
+    <text x="362" y="70">placed in the scene frame</text>
+    <text x="362" y="88" fill="#666666">no landmark check of the alignment</text>
+
+    <rect x="350" y="128" width="310" height="92" rx="6" fill="#ffffff" stroke="#257de0"/>
+    <text x="362" y="150">space: uniform scale × 0.9532</text>
+    <text x="362" y="170">time: resampled to 15 fps, 401 web frames</text>
+    <text x="362" y="188">annotations keep the 60 fps source</text>
+    <text x="362" y="206">frame number and are converted on use</text>
+
+    <rect x="350" y="246" width="310" height="54" rx="6" fill="#ffffff" stroke="#c2c2c2"/>
+    <text x="362" y="268">no further scale correction:</text>
+    <text x="362" y="286" fill="#666666">the adjustment is already in the models</text>
+
+    <rect x="700" y="100" width="240" height="140" rx="8" fill="#191919"/>
+    <text x="716" y="128" font-weight="600" fill="#ffffff" font-size="13">Weaver, loom and hall</text>
+    <text x="716" y="150" fill="#e7e7e7">in one navigable scene</text>
+    <text x="716" y="178" fill="#e7e7e7">30 anchors on loom parts;</text>
+    <text x="716" y="196" fill="#e7e7e7">moving parts keyed to source</text>
+    <text x="716" y="214" fill="#e7e7e7">frames (reed and batten 28,</text>
+    <text x="716" y="232" fill="#e7e7e7">shuttle 36 keyframes)</text>
+  </g>
+  <g stroke="#666666" stroke-width="1.4" fill="none">
+    <line x1="321" y1="75" x2="348" y2="75" marker-end="url(#a)"/>
+    <line x1="321" y1="174" x2="348" y2="174" marker-end="url(#a)"/>
+    <line x1="321" y1="273" x2="348" y2="273" marker-end="url(#a)"/>
+    <path d="M661,75 C680,75 680,140 698,140" marker-end="url(#a)"/>
+    <line x1="661" y1="174" x2="698" y2="174" marker-end="url(#a)"/>
+    <path d="M661,273 C680,273 680,210 698,210" marker-end="url(#a)"/>
+  </g>
+  <line x1="20" y1="326" x2="940" y2="326" stroke="#e7e7e7"/>
+  <text x="20" y="346" font-size="12" fill="#444444">The source data were captured by a partner within a separate documentation project. Values from the archive's item and asset records.</text>
+</svg>

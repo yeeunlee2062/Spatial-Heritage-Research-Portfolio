@@ -26,8 +26,8 @@ TSE-U asks when a change between two scans of a stone element can be claimed, an
 - **Decision rules.** Four rules are compared:
   - a fixed 5 mm threshold;
   - a fixed threshold set on the pilot split for a 5 % false-positive rate;
-  - the nominal 1.96·u;
-  - k·u, with k taken from the pilot split's unchanged elements.
+  - the nominal 1.96 × u;
+  - k × u, with k taken from the pilot split's unchanged elements.
 - **Outcomes.** Each assessment ends as "significant change", "not detected" or "insufficient observation".
 
 The protocol was frozen before the pilot and test splits were run ([PROTOCOL.md](PROTOCOL.md)), and only the evaluation reads the truth files.
@@ -37,7 +37,7 @@ The protocol was frozen before the pilot and test splits were run ([PROTOCOL.md]
 | Experiment | Size | Result |
 |---|---|---|
 | A, main comparison | 600 test pairs × 4 registrations; 120 pilot pairs for calibration | Point-to-plane on stable controls: error at targets 1.4 mm (median, 2 mm noise); mean absolute error of the normal estimate 0.60–0.73 mm. On all points the registration absorbs 56–60 % of the change. Point-to-point leaves a twist of about 0.13°. |
-| Null | 200 pairs without change | 1.96·u flags 58 % of unchanged elements; k·u (k = 8.45 from the pilot) flags 1.65 % (95 % CI 0.83–2.58). |
+| Null | 200 pairs without change | 1.96 × u flags 58 % of unchanged elements; k × u (k = 8.45 from the pilot) flags 1.65 % (95 % CI 0.83–2.58). |
 | B0, analytic controls | four shapes, three face sets | One plane constrains 3 of 6 pose parameters. A translation is recovered in full only from three non-parallel faces. |
 | B1, direction | 140 pairs, two stations | Normal shifts are detected; a 10 mm slide along the face is estimated as 0.6 mm and detected in 3 % of cases. |
 | B2, scale | 40 pairs, radii 10–100 mm | The detection limit falls from 2.2 to 0.75 mm up to 50 mm, while a 5 mm recess shrinks to 3.5 mm and then to 0.9 mm at 100 mm. |

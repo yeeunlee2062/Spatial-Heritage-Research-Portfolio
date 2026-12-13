@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you refer to this portfolio or the TSE-U benchmark, please cite it using these metadata."
+type: software
+title: "Spatial Heritage Research Portfolio"
+abstract: >-
+  Five case studies on reconstructing, integrating and validating spatial
+  evidence for heritage conservation, and TSE-U, a synthetic benchmark of
+  element-level change estimates with their uncertainty and evidence on the
+  geometry of a stone pagoda.
+authors:
+  - family-names: Lee
+    given-names: Yeeun
+    affiliation: Korea National University of Heritage
+version: 1.0.0
+date-released: 2026-12-13
+repository-code: "https://github.com/yeeunlee2062/Spatial-Heritage-Research-Portfolio"
+license:
+  - MIT
+  - CC-BY-4.0

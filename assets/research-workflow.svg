@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 290" width="964" height="290" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title>Research workflow: spatial observations, reconstruction and integration, geometric and empirical validation, evidence and uncertainty modelling, research and conservation interfaces, with feedback from validation to reconstruction</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666666"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#257de0"/>
+    </marker>
+  </defs>
+  <rect width="960" height="290" fill="#ffffff"/>
+  <g font-size="14" font-weight="600" fill="#191919" text-anchor="middle">
+    <rect x="12" y="20" width="168" height="64" rx="6" fill="#f5f7fa" stroke="#c2c2c2"/>
+    <text x="96" y="47">Spatial</text><text x="96" y="66">observations</text>
+    <rect x="207" y="20" width="168" height="64" rx="6" fill="#f5f7fa" stroke="#c2c2c2"/>
+    <text x="291" y="47">Reconstruction</text><text x="291" y="66">and integration</text>
+    <rect x="402" y="20" width="168" height="64" rx="6" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+    <text x="486" y="47">Geometric and</text><text x="486" y="66">empirical validation</text>
+    <rect x="597" y="20" width="168" height="64" rx="6" fill="#f5f7fa" stroke="#c2c2c2"/>
+    <text x="681" y="47">Evidence and</text><text x="681" y="66">uncertainty modelling</text>
+    <rect x="784" y="20" width="168" height="64" rx="6" fill="#f5f7fa" stroke="#c2c2c2"/>
+    <text x="868" y="47">Research and</text><text x="868" y="66" font-size="13.5">conservation interfaces</text>
+  </g>
+  <g stroke="#666666" stroke-width="1.5" fill="none">
+    <line x1="181" y1="52" x2="205" y2="52" marker-end="url(#a)"/>
+    <line x1="376" y1="52" x2="400" y2="52" marker-end="url(#a)"/>
+    <line x1="571" y1="52" x2="595" y2="52" marker-end="url(#a)"/>
+    <line x1="766" y1="52" x2="782" y2="52" marker-end="url(#a)"/>
+  </g>
+  <path d="M486,86 C486,122 291,122 291,88" fill="none" stroke="#257de0" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#b)"/>
+  <text x="388" y="134" font-size="12" fill="#257de0" text-anchor="middle">feedback: revise the reconstruction</text>
+  <g font-size="12" fill="#444444">
+    <text x="16" y="172">Multi-camera and</text>
+    <text x="16" y="188">volumetric capture,</text>
+    <text x="16" y="204">published survey reports,</text>
+    <text x="16" y="220">3D scans of specimens</text>
+    <text x="211" y="172">Camera recovery and</text>
+    <text x="211" y="188">per-frame 3DGS; one scene</text>
+    <text x="211" y="204">from heterogeneous models;</text>
+    <text x="211" y="220">a model per surveyed stone</text>
+    <text x="406" y="172">Reprojection and</text>
+    <text x="406" y="188">silhouette checks;</text>
+    <text x="406" y="204">a synthetic benchmark</text>
+    <text x="406" y="220">with known change</text>
+    <text x="601" y="172">Claims linked to their</text>
+    <text x="601" y="188">sources; estimates with</text>
+    <text x="601" y="204">uncertainty and an</text>
+    <text x="601" y="220">explicit decision</text>
+    <text x="788" y="172">4D viewers; a per-stone</text>
+    <text x="788" y="188">explorer; map narratives</text>
+    <text x="788" y="204">around 3D specimens</text>
+  </g>
+  <line x1="12" y1="150" x2="948" y2="150" stroke="#e7e7e7"/>
+  <text x="12" y="266" font-size="11" fill="#666666">Below each stage: where the case studies supply evidence for it. No single project covers every stage.</text>
+</svg>

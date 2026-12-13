@@ -1,0 +1,30 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tse-u-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: time-space-evidence/tse-u
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: time-space-evidence/tse-u/requirements.txt
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+
+  documents:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python tools/check_docs.py
