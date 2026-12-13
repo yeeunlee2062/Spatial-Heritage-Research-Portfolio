@@ -1,6 +1,6 @@
 # Reproducibility: Magoksa stone pagoda
 
-## Source repository and commits
+## 1. Source and version
 
 The code, transcribed records, models, exposure series and graph are kept in the author's private repository, HBIM_3D_visualization, and are available on request. The commits below identify the versions behind the case study.
 
@@ -9,7 +9,7 @@ The code, transcribed records, models, exposure series and graph are kept in the
 | Explorer, pipeline, records and graph as deployed | `61cdaad` |
 | Method audit: pre-survey window, surface-level analysis, crosswalk, evidence status, tests (branch `method-audit-p0`) | `b92696f` |
 
-## What can be checked from public files
+## 2. What can be checked from public files
 
 - **Survey values and exposure.** The values used by TSE-U are in [magoksa_records_extract.json](../time-space-evidence/tse-u/data/sample/magoksa_records_extract.json): damage shares for the 122 face-pieces, the storey offsets and the five source conflicts, each cited to its report and page, and the modelled 1991–2015 exposure of the 101 surfaces.
 - **Geometry.** The exported presentation model is in [magoksa_scan_geometry.npz](../time-space-evidence/tse-u/data/sample/magoksa_scan_geometry.npz), with its units, identifiers and hash in [geometry_manifest.json](../time-space-evidence/tse-u/data/geometry_manifest.json).
@@ -17,7 +17,7 @@ The code, transcribed records, models, exposure series and graph are kept in the
 
 The explorer at [magoksa-pagoda-twin.netlify.app](https://magoksa-pagoda-twin.netlify.app/) is built from `61cdaad`. The explorer was not regenerated in the audit. Its condition-space view still shows the stone-level correlation with the 1991–2020 climate normals, which the README of the private repository now describes as descriptive only. The inferential results quoted in the case study come from `b92696f`.
 
-## Running the analyses (with access to the private repository)
+## 3. Running the code (with access to the private repository)
 
 ### Environment
 
@@ -47,9 +47,9 @@ python -m pytest -q tests                 # 17 tests
 
 **Seeds and resampling.** `compare_pre2016.py` uses the seed 20261213, with 10,000 within-member permutations and 5,000 member bootstrap draws. The default run of `src/exposure.py` reproduces the published exposure files byte for byte (SHA-256 of `data/twin_exposure.json` begins `31479eff`).
 
-The figure [media/surface_analysis.png](media/surface_analysis.png) is drawn from `data/compare_pre2016.json` by [tools/make_case_figures.py](../tools/make_case_figures.py).
+The figure [media/surface_analysis.png](media/surface_analysis.png) is drawn from `data/compare_pre2016.json` by [make_case_figures.py](../.github/scripts/make_case_figures.py).
 
-## Data and rights
+## 4. Data and rights
 
 - **Survey reports.** Values are transcribed from the published reports and cited to document and page. No drawings, maps or photographs from the reports are reproduced.
 - **Climate data.** ERA5 hourly reanalysis (Copernicus Climate Change Service), obtained through the Open-Meteo API under CC BY 4.0. The responses used are stored in `data/raw/era5_hourly/` of the private repository.

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TSE-U evidence view: Gunsuri main hall (prototype)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root {
+    --ink: #191919; --ink2: #666666; --line: #e7e7e7; --axis: #c2c2c2; --bg: #f6f6f4; --panel: #ffffff;
+    --us: #257de0; --usvs: #f47230; --usvn: #00b894; --ph: #c2c2c2; --conflict: #d92d20; --ok: #1a7f4b;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+    font-family: Pretendard, -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 13px; }
+  .app { display: grid; grid-template-columns: 280px 1fr 400px; grid-template-rows: 56px 1fr; height: 100vh; }
+  header { grid-column: 1 / 4; display: flex; align-items: center; gap: 16px; padding: 0 20px;
+    background: var(--panel); border-bottom: 1px solid var(--line); }
+  header .kicker { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink2); }
+  header h1 { font-size: 17px; margin: 0; font-weight: 700; }
+  header h1 span { font-weight: 400; color: var(--ink2); margin-left: 6px; }
+  header .chips { margin-left: auto; display: flex; gap: 8px; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; font-size: 11.5px; color: var(--ink2); background: #fafafa; }
+  .chip.warn { border-color: #f2c7c3; color: #9b1c13; background: #fdf3f2; }
+  aside { background: var(--panel); overflow: auto; padding: 16px 16px 24px; }
+  aside.left { border-right: 1px solid var(--line); }
+  aside.right { border-left: 1px solid var(--line); padding: 18px 20px; }
+  h2 { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink2); margin: 18px 0 8px; font-weight: 600; }
+  h2:first-child { margin-top: 0; }
+  .layer { display: grid; grid-template-columns: 18px 1fr auto; gap: 8px; align-items: start; padding: 7px 8px;
+    border-radius: 8px; cursor: pointer; user-select: none; }
+  .layer:hover { background: #f4f4f2; }
+  .layer.off { opacity: .4; }
+  .layer.info { cursor: default; }
+  .sw { width: 14px; height: 14px; border-radius: 4px; margin-top: 2px; }
+  .sw.ph { background: repeating-linear-gradient(135deg, #c2c2c2 0 3px, #fff 3px 6px); border: 1px solid #c2c2c2; }
+  .layer b { display: block; font-size: 13px; }
+  .layer small { color: var(--ink2); font-size: 11.5px; line-height: 1.35; display: block; }
+  .count { font-variant-numeric: tabular-nums; color: var(--ink2); font-size: 12px; }
+  .seg { display: flex; background: #f1f1ef; border-radius: 8px; padding: 3px; }
+  .seg button { flex: 1; border: 0; background: transparent; padding: 7px 6px; border-radius: 6px; font: inherit; font-size: 12px; cursor: pointer; color: var(--ink2); }
+  .seg button.on { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); font-weight: 600; }
+  .check { display: flex; gap: 8px; align-items: center; padding: 6px 8px; cursor: pointer; }
+  .check i { width: 18px; height: 3px; background: var(--conflict); display: inline-block; }
+  .el { display: grid; grid-template-columns: 10px 44px 1fr; gap: 8px; align-items: center; padding: 5px 8px; border-radius: 6px; cursor: pointer; }
+  .el:hover { background: #f4f4f2; }
+  .el.sel { background: #eef4fd; }
+  .el .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .el code { font-size: 11px; color: var(--ink2); font-family: ui-monospace, Menlo, monospace; }
+  .el.dim { opacity: .35; }
+  main { display: grid; grid-template-rows: minmax(0, 1fr) auto; min-width: 0; min-height: 0; }
+  .stage { position: relative; min-height: 0; }
+  canvas { display: block; width: 100%; height: 100%; }
+  .overlay { position: absolute; pointer-events: none; }
+  .north { right: 16px; top: 14px; text-align: center; font-size: 11px; color: var(--ink2); }
+  .north svg { display: block; margin: 0 auto 2px; }
+  .note { left: 16px; bottom: 12px; font-size: 11.5px; color: var(--ink2); background: rgba(255,255,255,.85); padding: 6px 10px; border-radius: 6px; }
+  .tag { position: absolute; transform: translate(-50%, -100%); background: var(--ink); color: #fff; padding: 5px 9px; border-radius: 6px;
+    font-size: 12px; white-space: nowrap; pointer-events: none; }
+  .tag::after { content: ""; position: absolute; left: 50%; bottom: -5px; margin-left: -5px; border: 5px solid transparent; border-bottom: 0; border-top-color: var(--ink); }
+  .tip { position: absolute; background: #fff; border: 1px solid var(--line); box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    padding: 6px 9px; border-radius: 6px; font-size: 12px; pointer-events: none; display: none; }
+  .claims { background: var(--panel); border-top: 1px solid var(--line); padding: 12px 18px; overflow: auto; }
+  .claims table { table-layout: fixed; }
+  .claims .head { display: flex; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; }
+  .claims .head h2 { margin: 0; }
+  .claims .head .sum { color: var(--ink2); font-size: 12px; }
+  table { border-collapse: collapse; width: 100%; }
+  .claims table { margin-top: 8px; }
+  .claims td, .claims th { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .claims th { font-size: 11px; color: var(--ink2); font-weight: 600; }
+  .claims td.id { font-family: ui-monospace, Menlo, monospace; font-size: 11.5px; color: var(--ink2); width: 34px; }
+  .claims td.as { width: 86px; color: var(--ink2); }
+  .verdict { display: inline-flex; gap: 5px; align-items: center; font-weight: 600; font-size: 12px; white-space: nowrap; }
+  .verdict.acc { color: var(--ok); }
+  .verdict.rej { color: var(--conflict); }
+  .rule { display: inline-block; font-family: ui-monospace, Menlo, monospace; font-size: 11px; background: #f1f1ef; border-radius: 4px; padding: 1px 6px; margin-right: 6px; }
+  .rule.new { background: #fff; border: 1px dashed #999; padding: 0 5px; }
+  .rule sup { font-family: Pretendard, sans-serif; font-size: 9px; margin-left: 3px; color: var(--ink2); }
+  .rl { line-height: 1.5; }
+  .rmsg { color: var(--ink2); font-size: 11.5px; }
+  .claims tr.hl td { background: #f7fafe; }
+  .card-id { font-family: ui-monospace, Menlo, monospace; color: var(--ink2); font-size: 12px; }
+  .card h3 { font-size: 20px; margin: 2px 0 2px; }
+  .card .ko { color: var(--ink2); font-size: 13px; }
+  .badge { display: inline-flex; gap: 6px; align-items: center; border-radius: 999px; padding: 3px 10px 3px 8px; font-size: 12px; font-weight: 600; margin-top: 10px; }
+  .badge .sw { margin: 0; width: 10px; height: 10px; border-radius: 50%; }
+  .props td { padding: 7px 0; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 12.5px; }
+  .props td:first-child { color: var(--ink2); width: 118px; padding-right: 10px; }
+  .props .src { color: var(--ink2); font-size: 11.5px; margin-top: 3px; display: flex; gap: 6px; align-items: center; }
+  .props .src .sw { width: 9px; height: 9px; margin: 0; border-radius: 2px; }
+  .box { border: 1px solid #f2c7c3; background: #fdf6f5; border-radius: 10px; padding: 12px 14px; margin-top: 16px; }
+  .box h4 { margin: 0 0 4px; font-size: 13px; color: #9b1c13; display: flex; gap: 6px; align-items: center; }
+  .box p { margin: 4px 0 0; color: var(--ink2); font-size: 12px; line-height: 1.45; }
+  .alt { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-top: 16px; }
+  .alt h4 { margin: 0 0 6px; font-size: 13px; }
+  .alt li { margin: 4px 0; font-size: 12px; }
+  .alt ul { padding-left: 18px; margin: 0; }
+  .alt .no { color: var(--ink2); }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div>
+      <div class="kicker">TSE-U evidence view</div>
+      <h1>Gunsuri Temple Site, main hall<span>군수리사지 금당</span></h1>
+    </div>
+    <div class="chips">
+      <span class="chip warn">Schematic geometry, not a measured model</span>
+      <span class="chip" id="ver">data</span>
+    </div>
+  </header>
+
+  <aside class="left">
+    <h2>Reconstruction type</h2>
+    <div id="layers"></div>
+    <h2>Plan version</h2>
+    <div class="seg" id="opts">
+      <button data-v="option1" class="on">Option 1, adopted</button>
+      <button data-v="option2">Option 2</button>
+    </div>
+    <h2>Records</h2>
+    <label class="check" id="rec"><input type="checkbox" checked> <i></i> Site-description outline, 27.27 × 18.18 m</label>
+    <h2>Elements</h2>
+    <div id="els"></div>
+  </aside>
+
+  <main>
+    <div class="stage" id="stage">
+      <canvas id="c"></canvas>
+      <div class="overlay north"><svg width="22" height="28" viewBox="0 0 22 28"><path d="M11 2 L19 24 L11 19 L3 24 Z" fill="#191919"/></svg>N</div>
+      <div class="overlay note">Plan from the 2025 restoration-design report; heights marked placeholder have no source. Grid 5 m.</div>
+      <div class="tag" id="tag" style="display:none"></div>
+      <div class="tip" id="tip"></div>
+    </div>
+    <section class="claims">
+      <div class="head"><h2>Claim check: TSE-U rules on documentary claims</h2><span class="sum" id="sum"></span></div>
+      <table><colgroup><col style="width:34px"><col style="width:31%"><col style="width:82px"><col style="width:76px"><col></colgroup><thead><tr><th></th><th>Claim</th><th>Asserted as</th><th>Verdict</th><th>Rules</th></tr></thead><tbody id="claims"></tbody></table>
+    </section>
+  </main>
+
+  <aside class="right"><div class="card" id="card"></div></aside>
+</div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+const COLORS = { "US": "#257de0", "USV/s": "#f47230", "USV/n": "#00b894", "record": "#d92d20" };
+const ROOFS = new Set(["GS-09", "GS-10"]);
+const q = new URLSearchParams(location.search);
+const state = {
+  hidden: new Set((q.get("hide") || "").split(",").filter(Boolean)),
+  variant: q.get("option") === "2" ? "option2" : "option1",
+  record: q.get("record") !== "0",
+  selected: q.get("select") || "GS-01",
+};
+
+const data = await (await fetch("golden_hall.json")).json();
+const byId = Object.fromEntries(data.elements.map(e => [e.id, e]));
+document.getElementById("ver").textContent = `golden_hall.json v${data.version}`;
+
+// ---------- claim rules ----------
+function sum(a) { return a.reduce((s, v) => s + v, 0); }
+const derived = { aisle_span_y: sum(data.plan.aisle_bays_y_mm) / 1000 };
+function evaluate(c) {
+  const el = byId[c.element], p = el.properties[c.property], hits = [];
+  if (c.asserted_as === "measured" && p.type !== "US")
+    hits.push(["modelled_as_measured", `the evidence is ${p.type}`]);
+  if (["measured", "fact"].includes(c.asserted_as) && p.type === "USV/n")
+    hits.push(["indirect_source_only", "comparanda or rules only"]);
+  if (el.conflict && c.value_m !== undefined && !c.acknowledges_conflict)
+    hits.push(["missing_conflict", `${el.conflict.values.length} registered values`]);
+  if (el.alternatives && c.asserted_as === "fact" && !c.acknowledges_alternatives)
+    hits.push(["missing_alternative", "alternative plan registered", true]);
+  if (c.check_min && c.value_m < derived[c.check_min])
+    hits.push(["geometric_consistency", `${c.value_m.toFixed(2)} m < ${derived[c.check_min].toFixed(2)} m aisle span`, true]);
+  return hits;
+}
+const tbody = document.getElementById("claims");
+let nAcc = 0;
+for (const c of data.claims) {
+  const hits = evaluate(c), ok = hits.length === 0;
+  nAcc += ok;
+  const tr = document.createElement("tr");
+  tr.dataset.el = c.element;
+  tr.innerHTML = `<td class="id">${c.id}</td><td>${c.text}</td><td class="as">${c.asserted_as}</td>
+    <td><span class="verdict ${ok ? "acc" : "rej"}">${ok ? "✓ Accept" : "✕ Reject"}</span></td>
+    <td>${ok ? `<span class="rmsg">consistent with ${byId[c.element].properties[c.property].type} evidence</span>` :
+      hits.map(h => `<div class="rl"><span class="rule ${h[2] ? "new" : ""}">${h[0]}${h[2] ? "<sup>new</sup>" : ""}</span><span class="rmsg">${h[1]}</span></div>`).join("")}</td>`;
+  tr.addEventListener("click", () => select(c.element));
+  tbody.appendChild(tr);
+}
+document.getElementById("sum").textContent =
+  `${nAcc} accepted, ${data.claims.length - nAcc} rejected. Rules marked new are added in this view; the others come from TSE-U.`;
+
+// ---------- left panel ----------
+const typeCount = t => data.elements.filter(e => e.type === t).length;
+const phCount = sum(data.elements.map(e => e.properties.filter(p => p.type === "placeholder").length));
+const layers = document.getElementById("layers");
+for (const t of ["US", "USV/s", "USV/n"]) {
+  const d = document.createElement("div");
+  d.className = "layer" + (state.hidden.has(t) ? " off" : "");
+  d.innerHTML = `<span class="sw" style="background:${COLORS[t]}"></span><div><b>${t}</b><small>${data.types[t]}</small></div><span class="count">${typeCount(t)}</span>`;
+  d.addEventListener("click", () => { state.hidden.has(t) ? state.hidden.delete(t) : state.hidden.add(t); d.classList.toggle("off"); apply(); });
+  layers.appendChild(d);
+}
+const ph = document.createElement("div");
+ph.className = "layer info";
+ph.innerHTML = `<span class="sw ph"></span><div><b>Placeholder</b><small>${phCount} values with no source: heights, stair size, aisle-roof geometry</small></div><span class="count">${phCount}</span>`;
+layers.appendChild(ph);
+document.querySelectorAll("#opts button").forEach(b => {
+  b.classList.toggle("on", b.dataset.v === state.variant);
+  b.addEventListener("click", () => { state.variant = b.dataset.v; document.querySelectorAll("#opts button").forEach(x => x.classList.toggle("on", x === b)); apply(); });
+});
+const recBox = document.querySelector("#rec input");
+recBox.checked = state.record;
+recBox.addEventListener("change", () => { state.record = recBox.checked; apply(); });
+const els = document.getElementById("els");
+for (const e of data.elements) {
+  const d = document.createElement("div");
+  d.className = "el"; d.dataset.id = e.id;
+  d.innerHTML = `<span class="dot" style="background:${COLORS[e.type]}"></span><code>${e.id}</code><span>${e.name}</span>`;
+  d.addEventListener("click", () => select(e.id));
+  els.appendChild(d);
+}
+
+// ---------- 3D ----------
+const stage = document.getElementById("stage"), canvas = document.getElementById("c");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(window.devicePixelRatio);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color("#f6f6f4");
+const camera = new THREE.PerspectiveCamera(28, 1, 1, 500);
+camera.position.set(36, 30, 44);
+const controls = new OrbitControls(camera, canvas);
+controls.target.set(0, 3.2, 0);
+controls.enableDamping = true;
+scene.add(new THREE.HemisphereLight("#ffffff", "#d8d8d2", 2.0));
+const sun = new THREE.DirectionalLight("#ffffff", 2.2);
+sun.position.set(25, 45, 30);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -30, right: 30, top: 30, bottom: -30, near: 1, far: 120 });
+sun.shadow.bias = -0.0005;
+scene.add(sun);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(90, 70), new THREE.MeshStandardMaterial({ color: "#ecece8", roughness: 1 }));
+ground.rotation.x = -Math.PI / 2; ground.position.y = -0.01; ground.receiveShadow = true;
+scene.add(ground);
+const grid = new THREE.GridHelper(70, 14, "#d6d6d0", "#dfdfda");
+grid.position.y = 0.005;
+scene.add(grid);
+
+const objects = [];
+const gltf = await new GLTFLoader().loadAsync("model/golden_hall.glb");
+gltf.scene.traverse(o => {
+  if (!o.isMesh || !o.userData.element_id) return;
+  const t = o.userData.etype, roof = ROOFS.has(o.userData.element_id);
+  o.material = new THREE.MeshStandardMaterial({
+    color: COLORS[t], roughness: .8, metalness: 0, transparent: roof, opacity: roof ? .22 : 1,
+    depthWrite: !roof, side: THREE.DoubleSide, emissive: "#000000" });
+  o.castShadow = !roof; o.receiveShadow = true;
+  const edges = new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry, 30),
+    new THREE.LineBasicMaterial({ color: new THREE.Color(COLORS[t]).multiplyScalar(.55), transparent: true, opacity: roof ? .55 : .7 }));
+  o.add(edges); o.userData.edges = edges;
+  objects.push(o);
+});
+scene.add(gltf.scene);
+
+function visible(o) {
+  const u = o.userData;
+  if (u.etype === "record") return state.record;
+  if (state.hidden.has(u.etype)) return false;
+  return u.variant === "all" || u.variant === state.variant;
+}
+function apply() {
+  for (const o of objects) {
+    o.visible = visible(o);
+    const sel = o.userData.element_id === state.selected;
+    o.material.emissive.set(sel ? COLORS[o.userData.etype] : "#000000");
+    o.material.emissiveIntensity = sel ? .45 : 0;
+    if (ROOFS.has(o.userData.element_id)) o.material.opacity = sel ? .5 : .22;
+  }
+  document.querySelectorAll(".el").forEach(d => {
+    const e = byId[d.dataset.id];
+    d.classList.toggle("sel", e.id === state.selected);
+    d.classList.toggle("dim", state.hidden.has(e.type));
+  });
+  document.querySelectorAll("#claims tr").forEach(tr => tr.classList.toggle("hl", tr.dataset.el === state.selected));
+}
+
+// ---------- right panel ----------
+function conflictChart(c) {
+  // Number line of the registered values; the shaded band is where the aisle column rows would not fit.
+  const W = 330, H = 92, x0 = 12, x1 = W - 22, lo = 17.6, hi = 20.6, y = 48;
+  const X = v => x0 + (v - lo) / (hi - lo) * (x1 - x0);
+  const span = derived.aisle_span_y;
+  const ticks = [18, 18.5, 19, 19.5, 20, 20.5].map(v =>
+    `<line x1="${X(v)}" x2="${X(v)}" y1="${y + 14}" y2="${y + 18}" stroke="#c2c2c2"/><text x="${X(v)}" y="${y + 30}" font-size="10.5" fill="#666" text-anchor="middle">${v.toFixed(1)}</text>`).join("");
+  const anchor = ["middle", "start", "end"], dx = [0, 6, -6];
+  const pts = c.values.map((v, i) => {
+    const col = i === c.values.length - 1 ? COLORS["USV/s"] : COLORS["US"];
+    return `<circle cx="${X(v.value_m)}" cy="${y}" r="5.5" fill="${col}" stroke="#fff" stroke-width="2"/>
+      <text x="${X(v.value_m)}" y="${y - 12}" dx="${dx[i]}" font-size="11" fill="#191919" text-anchor="${anchor[i]}">${v.value_m.toFixed(2)}</text>`;
+  }).join("");
+  return `<svg width="100%" viewBox="0 0 ${W} ${H}" role="img" aria-label="Registered values for the north-south length">
+    <rect x="${x0}" y="${y - 28}" width="${X(span) - x0}" height="42" fill="#fbe3e1"/>
+    <text x="${X(span) - 4}" y="${y - 32}" font-size="10.5" fill="#9b1c13" text-anchor="end">rows fall outside</text>
+    <line x1="${X(span)}" x2="${X(span)}" y1="${y - 42}" y2="${y + 14}" stroke="#666" stroke-dasharray="3 3"/>
+    <text x="${X(span) + 4}" y="${y - 32}" font-size="10.5" fill="#666">${span.toFixed(2)} m aisle span</text>
+    <line x1="${x0}" x2="${x1}" y1="${y + 14}" y2="${y + 14}" stroke="#c2c2c2"/>
+    ${ticks}${pts}
+    <text x="${x1 + 6}" y="${y + 18}" font-size="10.5" fill="#666">m</text>
+  </svg>`;
+}
+const SRC = { R25: "2025 report", YZFS: "Yingzao Fashi, via report", CMP: "comparable halls, via report" };
+function card() {
+  const e = byId[state.selected];
+  const rows = e.properties.map(p => `<tr><td>${p.name}</td><td>${p.value}
+    <div class="src"><span class="sw ${p.type === "placeholder" ? "ph" : ""}" style="${p.type === "placeholder" ? "" : `background:${COLORS[p.type]}`}"></span>${p.type === "placeholder" ? "placeholder, no source" : `${p.type}, ${SRC[p.source]} p. ${p.pages}`}</div></td></tr>`).join("");
+  let extra = "";
+  if (e.conflict) extra += `<div class="box"><h4>⚠ Registered conflict: ${e.conflict.property}</h4>
+    ${conflictChart(e.conflict)}
+    <p>${e.conflict.values.map(v => `<b>${v.value_m.toFixed(2)} m</b> ${v.where}`).join("; ")}. The model uses the adopted value; the red outline shows the site-description plan.</p></div>`;
+  if (e.alternatives) extra += `<div class="alt"><h4>Alternative hypotheses</h4><ul>${e.alternatives.map(a =>
+    `<li>${a.adopted ? "<b>" : ""}${a.label}${a.adopted ? "</b> (adopted)" : ""} <span class="no">p. ${a.pages}</span>${a.reason_not_adopted ? `<br><span class="no">Not adopted: ${a.reason_not_adopted}</span>` : ""}</li>`).join("")}</ul></div>`;
+  document.getElementById("card").innerHTML = `<div class="card-id">${e.id}</div><h3>${e.name}</h3><div class="ko">${e.name_ko}</div>
+    <span class="badge" style="background:${COLORS[e.type]}1f"><span class="sw" style="background:${COLORS[e.type]}"></span>${e.type}: ${data.types[e.type]}</span>
+    <h2 style="margin-top:20px">Properties and evidence</h2><table class="props">${rows}</table>${extra}`;
+}
+function select(id) { state.selected = id; card(); apply(); }
+
+// ---------- picking ----------
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), tip = document.getElementById("tip"), tag = document.getElementById("tag");
+function pick(ev) {
+  const r = canvas.getBoundingClientRect();
+  ndc.set((ev.clientX - r.left) / r.width * 2 - 1, -(ev.clientY - r.top) / r.height * 2 + 1);
+  ray.setFromCamera(ndc, camera);
+  const hits = ray.intersectObjects(objects.filter(o => o.visible), false).filter(h => h.object.userData.etype !== "record");
+  return (hits.find(h => !ROOFS.has(h.object.userData.element_id)) || hits[0])?.object;
+}
+canvas.addEventListener("pointermove", ev => {
+  const o = pick(ev);
+  if (!o) { tip.style.display = "none"; return; }
+  const e = byId[o.userData.element_id], r = stage.getBoundingClientRect();
+  tip.innerHTML = `<b>${e.name}</b> <span style="color:${COLORS[e.type]}">●</span> ${e.type}`;
+  Object.assign(tip.style, { display: "block", left: `${ev.clientX - r.left + 14}px`, top: `${ev.clientY - r.top + 14}px` });
+});
+canvas.addEventListener("click", ev => { const o = pick(ev); if (o) select(o.userData.element_id); });
+
+function placeTag() {
+  const sel = objects.filter(o => o.userData.element_id === state.selected && o.visible);
+  if (!sel.length) { tag.style.display = "none"; return; }
+  const box = new THREE.Box3();
+  sel.forEach(o => box.expandByObject(o));
+  const p = new THREE.Vector3((box.min.x + box.max.x) / 2, box.max.y, box.max.z).project(camera);
+  const r = stage.getBoundingClientRect();
+  tag.textContent = `${state.selected} ${byId[state.selected].name}`;
+  Object.assign(tag.style, { display: "block", left: `${(p.x + 1) / 2 * r.width}px`, top: `${(1 - p.y) / 2 * r.height - 8}px` });
+}
+function resize() {
+  const r = stage.getBoundingClientRect();
+  renderer.setSize(r.width, r.height, false);
+  camera.aspect = r.width / r.height; camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe(stage);
+resize(); card(); apply();
+let frames = 0;
+renderer.setAnimationLoop(() => {
+  controls.update(); renderer.render(scene, camera); placeTag();
+  if (++frames === 30) window.__ready = true;
+});
+</script>
+</body>
+</html>

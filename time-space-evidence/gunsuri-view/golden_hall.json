@@ -1,0 +1,163 @@
+{
+  "version": "0.1.0",
+  "case": "Main hall, Gunsuri Temple Site, Buyeo (Baekje, Sabi period)",
+  "status": "Schematic prototype. Plan dimensions follow the cited report; heights marked as placeholders are modelling choices with no source.",
+  "unit": "m",
+  "foot_m": 0.356,
+  "axis_note": "The site axis is N5°E (R25 p. 6). The model is aligned to grid north.",
+  "sources": {
+    "R25": "Restoration-design report on the Gunsuri Temple Site, 2025. Traditional Architecture Restoration Design course, Department of Traditional Architecture, Korea National University of Heritage. Unpublished student report; page numbers are the printed ones.",
+    "YZFS": "Yingzao Fashi (Song dynasty building treatise), as applied in R25.",
+    "CMP": "Comparable halls analysed in R25 (Neungsan-ri, Mireuksa, Asukadera, Horyuji, Hwangnyongsa, Sacheonwangsa)."
+  },
+  "types": {
+    "US": "Excavated remain",
+    "USV/s": "Hypothesis constrained by remains or traces",
+    "USV/n": "Hypothesis from comparanda or general rules",
+    "placeholder": "Modelling placeholder with no source"
+  },
+  "plan": {
+    "aisle_bays_x_mm": [2670, 2848, 2848, 2848, 3204, 2848, 2848, 2848, 2670],
+    "aisle_bays_y_mm": [2670, 2848, 3738, 3738, 2848, 2670],
+    "option1_main_lines": {"x": [1, 8], "y": [1, 5]},
+    "option2_main_bays_x_mm": [3560, 4272, 4272, 4272, 3560],
+    "option2_main_bays_y_mm": [3560, 5696, 3560],
+    "lower_stylobate_adopted_m": [27.056, 19.936],
+    "lower_stylobate_site_description_m": [27.27, 18.18],
+    "upper_stylobate_m": [25.27, 16.18],
+    "aisle_stone_m": 0.56,
+    "main_stone_m": 1.0,
+    "aisle_column_d_m": 0.38,
+    "main_column_d_m": 0.532,
+    "excavated_stones": [
+      {"where": "south row", "x_line": 3, "y_line": 0},
+      {"where": "north row", "x_line": 6, "y_line": 6},
+      {"where": "outside the north edge", "x_line": 5, "y_offset_m": 1.2}
+    ]
+  },
+  "heights_m": {
+    "lower_stylobate": {"value": 0.6, "placeholder": true},
+    "upper_stylobate": {"value": 0.6, "placeholder": true},
+    "aisle_column": {"value": 3.2, "placeholder": false, "note": "YZFS rule in R25 p. 18: 7 to 10 diameters, not above the central bay (3.204 m)"},
+    "main_column": {"value": 4.8, "placeholder": true},
+    "main_roof_rise": {"value": 4.391, "placeholder": false, "note": "One third of the side length, 13.172 m (R25 p. 18)"}
+  },
+  "elements": [
+    {
+      "id": "GS-01", "name": "Lower stylobate", "name_ko": "하층기단", "type": "US",
+      "properties": [
+        {"name": "Plan, site description", "value": "27.27 × 18.18 m", "type": "US", "source": "R25", "pages": "6, 8; Table 1, p. 9"},
+        {"name": "N–S length implied by Table 3", "value": "56.74 ft × 0.356 = 20.20 m", "type": "US", "source": "R25", "pages": "Table 3, p. 11"},
+        {"name": "Plan adopted for the restoration", "value": "27.056 × 19.936 m (76 × 56 ft)", "type": "USV/s", "source": "R25", "pages": "12"},
+        {"name": "Facing", "value": "Herringbone tiles on the south front; vertical tiles on the north and west", "type": "US", "source": "R25", "pages": "6, 8, 11"},
+        {"name": "Height", "value": "0.6 m", "type": "placeholder", "source": null, "pages": null}
+      ],
+      "conflict": {
+        "property": "N–S length",
+        "values": [
+          {"value_m": 18.18, "where": "Site description and Table 1 (pp. 6, 8, 9)"},
+          {"value_m": 20.20, "where": "Implied by Table 3 (p. 11)"},
+          {"value_m": 19.936, "where": "Adopted for the restoration (p. 12)"}
+        ]
+      }
+    },
+    {
+      "id": "GS-02", "name": "Upper stylobate", "name_ko": "상층기단", "type": "USV/s",
+      "properties": [
+        {"name": "Plan", "value": "25.27 × 16.18 m", "type": "USV/s", "source": "R25", "pages": "Table 1, p. 9"},
+        {"name": "Edge evidence", "value": "Line of tile fragments inside the lower edge; the text gives about 1.5 m, the table implies 1.0 m", "type": "USV/s", "source": "R25", "pages": "8, 9"},
+        {"name": "Area ratio to lower stylobate", "value": "0.82, within the 0.82–0.85 of comparable halls", "type": "USV/n", "source": "CMP", "pages": "9"},
+        {"name": "Height", "value": "0.6 m", "type": "placeholder", "source": null, "pages": null}
+      ]
+    },
+    {
+      "id": "GS-03", "name": "Excavated aisle foundation stones", "name_ko": "차양칸 초석 (출토)", "type": "US",
+      "properties": [
+        {"name": "Count and size", "value": "3 square stones, 560 × 560 mm", "type": "US", "source": "R25", "pages": "6, 8"},
+        {"name": "Position", "value": "One on the south side, one on the north side, one outside the north edge; positions in this model are approximate", "type": "US", "source": "R25", "pages": "6"}
+      ]
+    },
+    {
+      "id": "GS-04", "name": "Aisle foundation stones, restored", "name_ko": "차양칸 초석 (복원)", "type": "USV/s",
+      "properties": [
+        {"name": "Spacing", "value": "From the stones and the spacing of the foundation pits", "type": "USV/s", "source": "R25", "pages": "8, 12"}
+      ]
+    },
+    {
+      "id": "GS-05", "name": "Aisle columns", "name_ko": "차양칸 기둥", "type": "USV/s",
+      "properties": [
+        {"name": "Bays", "value": "9 × 6; 25.632 × 18.512 m (72 × 52 ft)", "type": "USV/s", "source": "R25", "pages": "11, 12"},
+        {"name": "Diameter", "value": "≈ 380 mm (1.06 ft), from the wood mark on an excavated stone", "type": "USV/s", "source": "R25", "pages": "8, 12"},
+        {"name": "Height", "value": "3.2 m", "type": "USV/n", "source": "YZFS", "pages": "18"}
+      ]
+    },
+    {
+      "id": "GS-06", "name": "Main foundation stones", "name_ko": "본채 초석", "type": "USV/n",
+      "properties": [
+        {"name": "Form", "value": "Square, about 1 m, as in comparable halls; none survive because the upper stylobate was cut away", "type": "USV/n", "source": "CMP", "pages": "10"}
+      ]
+    },
+    {
+      "id": "GS-07", "name": "Main columns", "name_ko": "본채 기둥", "type": "USV/n",
+      "properties": [
+        {"name": "Plan, option 1 (adopted)", "value": "7 × 4 bays, 20.292 × 13.172 m, rows aligned with the aisle", "type": "USV/n", "source": "CMP", "pages": "11–14"},
+        {"name": "Diameter", "value": "≈ 532 mm (1.5 ft): 380 mm × 1.43, the ratio at Hwangnyongsa and Sacheonwangsa", "type": "USV/n", "source": "CMP", "pages": "12"},
+        {"name": "Height", "value": "4.8 m", "type": "placeholder", "source": null, "pages": null}
+      ],
+      "alternatives": [
+        {"id": "option1", "label": "Option 1: rows aligned, 7 × 4 bays, 20.292 × 13.172 m", "adopted": true, "pages": "12, 14"},
+        {"id": "option2", "label": "Option 2: rows not aligned, 5 × 3 bays, 19.936 × 12.816 m (the report states 12.812 m)", "adopted": false, "pages": "13, 14", "reason_not_adopted": "Aisle and main columns are not tied, and the side stairs miss the axis of the end bays (p. 13)"}
+      ]
+    },
+    {
+      "id": "GS-08", "name": "Brackets and beams", "name_ko": "공포, 창방", "type": "USV/n",
+      "properties": [
+        {"name": "Bracket type", "value": "Column-top brackets without projection", "type": "USV/n", "source": "R25", "pages": "15"},
+        {"name": "Member width", "value": "193 mm main, 175 mm aisle (2nd and 3rd grade)", "type": "USV/n", "source": "YZFS", "pages": "17"}
+      ]
+    },
+    {
+      "id": "GS-09", "name": "Main roof", "name_ko": "본채 지붕", "type": "USV/n",
+      "properties": [
+        {"name": "Form", "value": "Hip-and-gable, from the 3 : 2 plan and comparable halls", "type": "USV/n", "source": "CMP", "pages": "18"},
+        {"name": "Rise", "value": "One third of the side length, 4.39 m", "type": "USV/n", "source": "YZFS", "pages": "18"}
+      ]
+    },
+    {
+      "id": "GS-10", "name": "Aisle roof", "name_ko": "차양 지붕", "type": "USV/n",
+      "properties": [
+        {"name": "Form", "value": "Simplified frame of the same bracket type", "type": "USV/n", "source": "R25", "pages": "19"},
+        {"name": "Geometry in this model", "value": "Lean-to between aisle and main columns", "type": "placeholder", "source": null, "pages": null}
+      ]
+    },
+    {
+      "id": "GS-11", "name": "Ridge-end ornaments", "name_ko": "치미", "type": "USV/s",
+      "properties": [
+        {"name": "Presence", "value": "Fragments found in excavation", "type": "USV/s", "source": "R25", "pages": "18"},
+        {"name": "Form", "value": "After the Busosanseong and Neungsan-ri examples", "type": "USV/n", "source": "CMP", "pages": "18"}
+      ]
+    },
+    {
+      "id": "GS-12", "name": "Stairs, south, north and west", "name_ko": "계단 (남, 북, 서)", "type": "USV/s",
+      "properties": [
+        {"name": "Evidence", "value": "Stair traces on the south, north and west", "type": "USV/s", "source": "R25", "pages": "6, 8"},
+        {"name": "Size", "value": "Width of the central bay, 1.2 m deep", "type": "placeholder", "source": null, "pages": null}
+      ]
+    },
+    {
+      "id": "GS-13", "name": "Stair, east", "name_ko": "계단 (동)", "type": "USV/n",
+      "properties": [
+        {"name": "Evidence", "value": "No trace; inferred from the other three sides", "type": "USV/n", "source": "R25", "pages": "6, 8"}
+      ]
+    }
+  ],
+  "claims": [
+    {"id": "C1", "text": "The lower stylobate measured 18.18 m north–south.", "element": "GS-01", "property": 0, "asserted_as": "measured", "value_m": 18.18, "check_min": "aisle_span_y", "acknowledges_conflict": false},
+    {"id": "C2", "text": "The lower stylobate is restored at 19.94 m north–south; the sources give 18.18 and 20.20 m.", "element": "GS-01", "property": 2, "asserted_as": "hypothesis", "value_m": 19.936, "check_min": "aisle_span_y", "acknowledges_conflict": true},
+    {"id": "C3", "text": "The aisle columns were about 380 mm in diameter.", "element": "GS-05", "property": 1, "asserted_as": "inferred"},
+    {"id": "C4", "text": "The main columns were 532 mm in diameter.", "element": "GS-07", "property": 1, "asserted_as": "measured"},
+    {"id": "C5", "text": "The main building had 7 × 4 bays.", "element": "GS-07", "property": 0, "asserted_as": "fact", "acknowledges_alternatives": false},
+    {"id": "C6", "text": "The main building is restored with 7 × 4 bays; a 5 × 3 plan remains possible.", "element": "GS-07", "property": 0, "asserted_as": "hypothesis", "acknowledges_alternatives": true},
+    {"id": "C7", "text": "The hall had stairs on all four sides.", "element": "GS-13", "property": 0, "asserted_as": "fact"}
+  ]
+}

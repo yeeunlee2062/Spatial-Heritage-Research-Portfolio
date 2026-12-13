@@ -1,6 +1,6 @@
 """Case-study figures drawn from the published data of the source repositories.
 
-  python tools/make_case_figures.py --hbim <HBIM_3D_visualization checkout at b92696f (private repository)>
+  python .github/scripts/make_case_figures.py --hbim <HBIM_3D_visualization checkout at b92696f (private repository)>
                                     --dhp <Digital-Heritage-Portfolio checkout at 79c706a>
 
 Writes magoksa-stone-twin/media/surface_analysis.png from data/compare_pre2016.json and
@@ -17,7 +17,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 BLUE, ORANGE, AQUA, YELLOW = "#257de0", "#f47230", "#00b894", "#f2a600"
 INK, INK2, GRID, AXIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
 plt.rcParams.update({

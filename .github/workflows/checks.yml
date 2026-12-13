@@ -27,4 +27,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python tools/check_docs.py
+      - run: python .github/scripts/check_docs.py

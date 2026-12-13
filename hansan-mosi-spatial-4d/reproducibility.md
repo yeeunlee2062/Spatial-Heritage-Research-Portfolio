@@ -1,6 +1,6 @@
 # Reproducibility: Hansan Mosi weaving
 
-## Source repository and commit
+## 1. Source and version
 
 [Digital-Heritage-Portfolio](https://github.com/yeeunlee2062/Digital-Heritage-Portfolio), folder `01_hansan-mosi-scene-archive/`, commit `79c706a91df0796e0bd55019b7a401de031aab05`.
 
@@ -11,9 +11,15 @@
 | `data-model/sample-records/AST_005.ttl` | The volumetric asset with its rights and licence |
 | `data-model/cq_validation_report.md`, `data-model/validation_report.md` | Competency-question results (eight pass, CQ6 partial) and the export report (27,602 triples, no SHACL violations); in Korean |
 
-The deployed archive is at [hansan-mosi-archive.vercel.app](https://hansan-mosi-archive.vercel.app/), and each record resolves at `/id/{ID}` by content negotiation.
+The deployed archive is at [hansan-mosi-archive.vercel.app](https://hansan-mosi-archive.vercel.app/).
 
-## Running the checks
+## 2. What can be checked from public files
+
+- **Records.** The data model, shapes, five sample records and validation reports listed above can be read and validated (section 3).
+- **Archive.** The deployed records resolve at `/id/{ID}` by content negotiation.
+- **Not checkable.** No landmark coordinates exist yet, so the alignment of the scene cannot be checked quantitatively from public data.
+
+## 3. Running the code
 
 The earlier portfolio's test suite validates the five sample records against the published shapes and checks that their JSON-LD and Turtle forms are isomorphic.
 
@@ -24,13 +30,14 @@ pip install rdflib pyshacl pytest
 python -m pytest -q tests/test_hansan_mosi_records.py
 ```
 
-## What is not public
+## 4. Data and rights
+
+**Not public.**
 
 - **Application code.** The code of the archive and of its integrated viewer is not published.
 - **Masters.** The volumetric master (a proprietary 4DS file) is provided on request, as its item record states. The loom and hall masters are not published. The web derivatives can be viewed in the archive.
-- **Alignment.** No landmark coordinates exist yet, so the alignment of the scene cannot be checked quantitatively from public data.
 
-## Rights
+**Rights.**
 
 - **Names and images of practitioners.** They appear as published in the archive.
 - **Rights and licences of each asset.** These are given in its record (`dcterms:license`, `hmv:IS_SUBJECT_TO_RIGHT`).

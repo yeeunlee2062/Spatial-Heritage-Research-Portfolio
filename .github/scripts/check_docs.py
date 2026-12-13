@@ -1,8 +1,8 @@
 """Repository checks for the documents.
 
-  python tools/check_docs.py
+  python .github/scripts/check_docs.py
 
-1. No middle dots (U+00B7, U+30FB, U+2027, U+2219) in Markdown, SVG or YAML files.
+1. No middle dots (U+00B7, U+30FB, U+2027, U+2219) in Markdown, SVG, YAML and HTML files.
 2. Every relative link and image in a Markdown file (Markdown syntax or <img src>) points to an
    existing file or folder of the repository.
 Exits with status 1 and a list of problems if a check fails.
@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 from urllib.parse import unquote
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DOTS = re.compile("[·・‧∙]")
 LINK = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)|<img[^>]+src=\"([^\"]+)\"")
 SKIP = ("http://", "https://", "mailto:", "#")
@@ -26,7 +26,7 @@ def files(*suffixes):
 
 def main():
     problems = []
-    for p in files(".md", ".svg", ".yml", ".yaml"):
+    for p in files(".md", ".svg", ".yml", ".yaml", ".html"):
         for i, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
             if DOTS.search(line):
                 problems.append(f"{p.relative_to(ROOT)}:{i}: middle dot")
