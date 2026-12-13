@@ -1,0 +1,114 @@
+{
+ "splits": {
+  "sanity": {
+   "pairs": 9,
+   "seeds": [
+    0,
+    3
+   ],
+   "limit": 0,
+   "element_rows": 936,
+   "registration_rows": 36,
+   "core_rows": 0,
+   "wall_time_s": 11.8,
+   "workers": 7,
+   "finished": "2026-12-13T17:46:00"
+  },
+  "pilot": {
+   "pairs": 120,
+   "seeds": [
+    1000,
+    1010
+   ],
+   "limit": 0,
+   "element_rows": 12480,
+   "registration_rows": 480,
+   "core_rows": 0,
+   "wall_time_s": 162.7,
+   "workers": 7,
+   "finished": "2026-12-13T17:48:43"
+  },
+  "test": {
+   "pairs": 600,
+   "seeds": [
+    2000,
+    2010
+   ],
+   "limit": 0,
+   "element_rows": 62400,
+   "registration_rows": 2400,
+   "core_rows": 0,
+   "wall_time_s": 648.5,
+   "workers": 7,
+   "finished": "2026-12-13T17:59:32"
+  },
+  "null200": {
+   "pairs": 200,
+   "seeds": [
+    3000,
+    3200
+   ],
+   "limit": 0,
+   "element_rows": 10400,
+   "registration_rows": 400,
+   "core_rows": 0,
+   "wall_time_s": 188.2,
+   "workers": 7,
+   "finished": "2026-12-13T18:02:41"
+  },
+  "b1": {
+   "pairs": 120,
+   "seeds": [
+    4000,
+    4010
+   ],
+   "limit": 0,
+   "element_rows": 4680,
+   "registration_rows": 240,
+   "core_rows": 0,
+   "wall_time_s": 112.1,
+   "workers": 7,
+   "finished": "2026-12-13T18:04:34"
+  },
+  "b1_null": {
+   "pairs": 20,
+   "seeds": [
+    4100,
+    4110
+   ],
+   "limit": 0,
+   "element_rows": 780,
+   "registration_rows": 40,
+   "core_rows": 0,
+   "wall_time_s": 19.8,
+   "workers": 7,
+   "finished": "2026-12-13T18:04:55"
+  },
+  "b2": {
+   "pairs": 40,
+   "seeds": [
+    5000,
+    5010
+   ],
+   "limit": 0,
+   "element_rows": 1040,
+   "registration_rows": 40,
+   "core_rows": 574400,
+   "wall_time_s": 69.8,
+   "workers": 7,
+   "finished": "2026-12-13T18:06:05"
+  }
+ },
+ "config": "configs/benchmark.yaml",
+ "config_hash": "7f08ebeb286a86c3",
+ "version": "1.0.0",
+ "geometry_npz": "data/sample/magoksa_scan_geometry.npz",
+ "geometry_sha256": "2c8b8b8e24024ffb7c0b1ecf52a04bc870e3f7f44381c0fe384d3380d1305b3a",
+ "source_model": "blender/pagoda_detailed.blend",
+ "source_commit": "61cdaad13c79a6aa9e7dbf3a742d93929cd84de0",
+ "python": "3.9.6",
+ "numpy": "2.0.2",
+ "scipy": "1.13.1",
+ "pandas": "2.3.3",
+ "platform": "macOS-14.4.1-arm64-arm-64bit"
+}

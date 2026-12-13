@@ -1,0 +1,35 @@
+{
+ "config_hash": "7f08ebeb286a86c3",
+ "test": {
+  "pairs": 600,
+  "element_rows": 62400,
+  "registration_not_ok": 157,
+  "primary_failures": 7406
+ },
+ "calibration": {
+  "point_to_plane|all": {
+   "fixed_fpr_threshold_mm": 0.67315,
+   "k": 4.050462467222583,
+   "n_null_elements": 3081,
+   "n_pairs": 120
+  },
+  "point_to_plane|stable": {
+   "fixed_fpr_threshold_mm": 3.4406,
+   "k": 8.450086746382448,
+   "n_null_elements": 3081,
+   "n_pairs": 120
+  },
+  "point_to_point|all": {
+   "fixed_fpr_threshold_mm": 4.804718499999999,
+   "k": 17.547700230489742,
+   "n_null_elements": 3080,
+   "n_pairs": 120
+  },
+  "point_to_point|stable": {
+   "fixed_fpr_threshold_mm": 8.828208999999996,
+   "k": 14.521968387102023,
+   "n_null_elements": 3080,
+   "n_pairs": 120
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "claims": 204,
+ "testset_sha256": "64e4c6fb9c6ad591bc7ab3196eb10fad19693010e9214a06b84a82545d3d2158",
+ "by_template": {
+  "supported": {
+   "T1_damage": 10,
+   "T2_dimension": 6,
+   "T3_storey": 6,
+   "T4_synthetic": 64,
+   "T5_exposure": 10,
+   "T6_condition": 4
+  },
+  "unsupported": {
+   "T1_damage": 10,
+   "T2_dimension": 6,
+   "T3_storey": 6,
+   "T4_synthetic": 64,
+   "T5_exposure": 10,
+   "T6_condition": 8
+  }
+ },
+ "by_split": {
+  "supported": {
+   "dev": 50,
+   "test": 50
+  },
+  "unsupported": {
+   "dev": 52,
+   "test": 52
+  }
+ }
+}

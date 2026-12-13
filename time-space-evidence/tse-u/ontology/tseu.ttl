@@ -1,0 +1,76 @@
+@prefix tseu: <https://w3id.org/tse-u/ns#> .
+@prefix crm:  <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Small working vocabulary for TSE-U evidence records. Classes are declared as subclasses of
+# SOSA, PROV-O and CIDOC CRM classes; no further alignment (CRMdig, CRMinf) is asserted here.
+# The namespace IRI is a placeholder that is not registered.
+
+tseu: a owl:Ontology ; rdfs:label "TSE-U evidence vocabulary (working draft)"@en .
+
+tseu:HeritageElement a owl:Class ; rdfs:subClassOf crm:E22_Human-Made_Object ;
+  rdfs:comment "A face-piece record of the reference model, identified by its canonical ID. Not a verified physical stone."@en .
+tseu:EpochObservation a owl:Class ; rdfs:subClassOf sosa:Observation ;
+  rdfs:comment "One point cloud epoch of an element's surroundings (synthetic, measured or documentary)."@en .
+tseu:RegistrationActivity a owl:Class ; rdfs:subClassOf prov:Activity .
+tseu:EstimationActivity a owl:Class ; rdfs:subClassOf prov:Activity .
+tseu:DisplacementEstimate a owl:Class ; rdfs:subClassOf prov:Entity .
+tseu:UncertaintyEstimate a owl:Class ; rdfs:subClassOf prov:Entity .
+tseu:ChangeAssessment a owl:Class ; rdfs:subClassOf prov:Entity .
+tseu:DocumentaryAssertion a owl:Class ; rdfs:subClassOf prov:Entity ;
+  rdfs:comment "A value stated in a survey report, kept as asserted and never overwritten by a new estimate."@en .
+
+tseu:Decision a skos:ConceptScheme .
+tseu:significant_change a skos:Concept ; skos:inScheme tseu:Decision ; skos:prefLabel "significant change"@en .
+tseu:not_detected a skos:Concept ; skos:inScheme tseu:Decision ; skos:prefLabel "not detected"@en ;
+  skos:definition "The estimate does not exceed the detection threshold. This does not establish that no change occurred."@en .
+tseu:insufficient_observation a skos:Concept ; skos:inScheme tseu:Decision ; skos:prefLabel "insufficient observation"@en .
+
+tseu:SourceType a skos:ConceptScheme .
+tseu:synthetic a skos:Concept ; skos:inScheme tseu:SourceType .
+tseu:measured a skos:Concept ; skos:inScheme tseu:SourceType .
+tseu:documentary a skos:Concept ; skos:inScheme tseu:SourceType .
+
+tseu:aboutElement a owl:ObjectProperty ; rdfs:range tseu:HeritageElement .
+tseu:decision a owl:ObjectProperty ; rdfs:range skos:Concept .
+tseu:sourceType a owl:ObjectProperty ; rdfs:range skos:Concept .
+tseu:atLevel a owl:DatatypeProperty .
+tseu:canonicalId a owl:DatatypeProperty .
+tseu:modelReference a owl:DatatypeProperty .
+tseu:physicalStoneStatus a owl:DatatypeProperty .
+tseu:epoch a owl:DatatypeProperty .
+tseu:geometryHash a owl:DatatypeProperty .
+tseu:coordinateFrame a owl:DatatypeProperty .
+tseu:unit a owl:DatatypeProperty .
+tseu:algorithm a owl:DatatypeProperty .
+tseu:configHash a owl:DatatypeProperty .
+tseu:transform a owl:DatatypeProperty .
+tseu:controlRegion a owl:DatatypeProperty .
+tseu:rmsePlaneMm a owl:DatatypeProperty .
+tseu:conditionNumber a owl:DatatypeProperty .
+tseu:estimateMm a owl:DatatypeProperty .
+tseu:estimator a owl:DatatypeProperty .
+tseu:normalReference a owl:DatatypeProperty .
+tseu:validCoreCount a owl:DatatypeProperty .
+tseu:standardUncertaintyMm a owl:DatatypeProperty .
+tseu:registrationComponentMm a owl:DatatypeProperty .
+tseu:ciLowMm a owl:DatatypeProperty .
+tseu:ciHighMm a owl:DatatypeProperty .
+tseu:uncertaintyMethod a owl:DatatypeProperty .
+tseu:assumptions a owl:DatatypeProperty .
+tseu:thresholdMm a owl:DatatypeProperty .
+tseu:rule a owl:DatatypeProperty .
+tseu:methodVersion a owl:DatatypeProperty .
+tseu:runId a owl:DatatypeProperty .
+tseu:sourceDocument a owl:DatatypeProperty .
+tseu:page a owl:DatatypeProperty .
+tseu:assertionType a owl:DatatypeProperty .
+tseu:observedYear a owl:DatatypeProperty .
+tseu:valueMm a owl:DatatypeProperty .
+tseu:valuePercent a owl:DatatypeProperty .
+tseu:interpretationStatus a owl:DatatypeProperty .

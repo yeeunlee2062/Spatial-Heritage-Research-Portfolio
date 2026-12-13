@@ -1,0 +1,231 @@
+{
+ "conforms": true,
+ "triples": 6132,
+ "assessments": 156,
+ "cq": {
+  "CQ1 Which t0 and t1 observations, with coordinate frame, exist for an element?": {
+   "rows": 4,
+   "sample": [
+    [
+     "MGP_B1__S__1",
+     "https://w3id.org/tse-u/magoksa/observation/test_SE_s2000_d0_nor_rig_n2_r1_o0_p/t0",
+     "t0",
+     "model frame of pagoda_detailed.blend",
+     "https://w3id.org/tse-u/ns#synthetic"
+    ],
+    [
+     "MGP_B1__S__1",
+     "https://w3id.org/tse-u/magoksa/observation/test_SE_s2000_d0_nor_rig_n2_r1_o0_p/t1",
+     "t1",
+     "model frame of pagoda_detailed.blend (epoch 1 before registration: perturbed)",
+     "https://w3id.org/tse-u/ns#synthetic"
+    ],
+    [
+     "MGP_B1__S__1",
+     "https://w3id.org/tse-u/magoksa/observation/test_SE_s2000_d10_nor_rig_n2_r1_o0_p/t0",
+     "t0",
+     "model frame of pagoda_detailed.blend",
+     "https://w3id.org/tse-u/ns#synthetic"
+    ],
+    [
+     "MGP_B1__S__1",
+     "https://w3id.org/tse-u/magoksa/observation/test_SE_s2000_d10_nor_rig_n2_r1_o0_p/t1",
+     "t1",
+     "model frame of pagoda_detailed.blend (epoch 1 before registration: perturbed)",
+     "https://w3id.org/tse-u/ns#synthetic"
+    ]
+   ],
+   "answered": true
+  },
+  "CQ2 Which registration method and configuration produced an element's estimate?": {
+   "rows": 6,
+   "sample": [
+    [
+     "MGP_R5__S__1",
+     "test_SE_s2000_d0_nor_rig_n2_r1_o0_p",
+     "point_to_plane",
+     "stable",
+     "7f08ebeb286a86c3"
+    ],
+    [
+     "MGP_R5__S__1",
+     "test_SE_s2000_d10_nor_rig_n2_r1_o0_p",
+     "point_to_plane",
+     "stable",
+     "7f08ebeb286a86c3"
+    ],
+    [
+     "MGP_R5__S__1",
+     "test_SE_s2000_d20_nor_rig_n2_r1_o0_p",
+     "point_to_plane",
+     "stable",
+     "7f08ebeb286a86c3"
+    ],
+    [
+     "MGP_R5__S__1",
+     "test_SE_s2000_d2_nor_rig_n2_r1_o0_p",
+     "point_to_plane",
+     "stable",
+     "7f08ebeb286a86c3"
+    ],
+    [
+     "MGP_R5__S__1",
+     "test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p",
+     "point_to_plane",
+     "stable",
+     "7f08ebeb286a86c3"
+    ],
+    [
+     "MGP_R5__S__1",
+     "test_SE_s2000_d5_nor_rig_n2_r1_o0_p",
+     "point_to_plane",
+     "stable",
+     "7f08ebeb286a86c3"
+    ]
+   ],
+   "answered": true
+  },
+  "CQ3 Estimate, uncertainty, threshold and decision of an element, together": {
+   "rows": 6,
+   "sample": [
+    [
+     "test_SE_s2000_d0_nor_rig_n2_r1_o0_p",
+     "-0.456",
+     "0.181",
+     "0.177",
+     "1.533",
+     "calibrated_uncertainty",
+     "https://w3id.org/tse-u/ns#not_detected"
+    ],
+    [
+     "test_SE_s2000_d10_nor_rig_n2_r1_o0_p",
+     "10.413",
+     "0.323",
+     "0.320",
+     "2.732",
+     "calibrated_uncertainty",
+     "https://w3id.org/tse-u/ns#significant_change"
+    ],
+    [
+     "test_SE_s2000_d20_nor_rig_n2_r1_o0_p",
+     "19.412",
+     "0.153",
+     "0.146",
+     "1.296",
+     "calibrated_uncertainty",
+     "https://w3id.org/tse-u/ns#significant_change"
+    ],
+    [
+     "test_SE_s2000_d2_nor_rig_n2_r1_o0_p",
+     "2.031",
+     "0.207",
+     "0.200",
+     "1.745",
+     "calibrated_uncertainty",
+     "https://w3id.org/tse-u/ns#significant_change"
+    ],
+    [
+     "test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p",
+     "5.142",
+     "0.306",
+     "0.294",
+     "2.585",
+     "calibrated_uncertainty",
+     "https://w3id.org/tse-u/ns#significant_change"
+    ],
+    [
+     "test_SE_s2000_d5_nor_rig_n2_r1_o0_p",
+     "4.660",
+     "0.265",
+     "0.261",
+     "2.235",
+     "calibrated_uncertainty",
+     "https://w3id.org/tse-u/ns#significant_change"
+    ]
+   ],
+   "answered": true
+  },
+  "CQ4 How many assessments are not detected versus insufficiently observed?": {
+   "rows": 2,
+   "sample": [
+    [
+     "https://w3id.org/tse-u/ns#not_detected",
+     "61"
+    ],
+    [
+     "https://w3id.org/tse-u/ns#significant_change",
+     "95"
+    ]
+   ],
+   "answered": true
+  },
+  "CQ5 How many records come from synthetic, measured or documentary sources?": {
+   "rows": 2,
+   "sample": [
+    [
+     "https://w3id.org/tse-u/ns#documentary",
+     "213"
+    ],
+    [
+     "https://w3id.org/tse-u/ns#synthetic",
+     "12"
+    ]
+   ],
+   "answered": true
+  },
+  "CQ6 Do documentary values and new estimates coexist for the same element without overwriting?": {
+   "rows": 6,
+   "sample": [
+    [
+     "MGP_B1__S__1",
+     "R2016",
+     "187",
+     "96.200",
+     "test_SE_s2000_d0_nor_rig_n2_r1_o0_p",
+     "0.509"
+    ],
+    [
+     "MGP_B1__S__1",
+     "R2016",
+     "187",
+     "96.200",
+     "test_SE_s2000_d10_nor_rig_n2_r1_o0_p",
+     "10.351"
+    ],
+    [
+     "MGP_B1__S__1",
+     "R2016",
+     "187",
+     "96.200",
+     "test_SE_s2000_d20_nor_rig_n2_r1_o0_p",
+     "20.318"
+    ],
+    [
+     "MGP_B1__S__1",
+     "R2016",
+     "187",
+     "96.200",
+     "test_SE_s2000_d2_nor_rig_n2_r1_o0_p",
+     "2.431"
+    ],
+    [
+     "MGP_B1__S__1",
+     "R2016",
+     "187",
+     "96.200",
+     "test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p",
+     "5.461"
+    ],
+    [
+     "MGP_B1__S__1",
+     "R2016",
+     "187",
+     "96.200",
+     "test_SE_s2000_d5_nor_rig_n2_r1_o0_p",
+     "4.737"
+    ]
+   ],
+   "answered": true
+  }
+ }
+}

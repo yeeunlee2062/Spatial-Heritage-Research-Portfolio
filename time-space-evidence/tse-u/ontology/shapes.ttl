@@ -1,0 +1,81 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix tseu: <https://w3id.org/tse-u/ns#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+tseu:ElementShape a sh:NodeShape ; sh:targetClass tseu:HeritageElement ;
+  sh:property [ sh:path tseu:canonicalId ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path tseu:modelReference ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:physicalStoneStatus ; sh:minCount 1 ] .
+
+tseu:ObservationShape a sh:NodeShape ; sh:targetClass tseu:EpochObservation ;
+  sh:property [ sh:path sosa:hasFeatureOfInterest ; sh:minCount 1 ; sh:class tseu:HeritageElement ] ;
+  sh:property [ sh:path tseu:sourceType ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( tseu:synthetic tseu:measured tseu:documentary ) ] ;
+  sh:property [ sh:path tseu:epoch ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path tseu:unit ; sh:minCount 1 ; sh:in ( "m" ) ] ;
+  sh:property [ sh:path tseu:coordinateFrame ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:geometryHash ; sh:minCount 1 ] .
+
+tseu:RegistrationShape a sh:NodeShape ; sh:targetClass tseu:RegistrationActivity ;
+  sh:property [ sh:path prov:used ; sh:minCount 2 ; sh:class tseu:EpochObservation ] ;
+  sh:property [ sh:path tseu:algorithm ; sh:minCount 1 ; sh:in ( "point_to_point" "point_to_plane" ) ] ;
+  sh:property [ sh:path tseu:controlRegion ; sh:minCount 1 ; sh:in ( "all" "stable" ) ] ;
+  sh:property [ sh:path tseu:configHash ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:transform ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:runId ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+tseu:EstimateShape a sh:NodeShape ; sh:targetClass tseu:DisplacementEstimate ;
+  sh:property [ sh:path tseu:aboutElement ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tseu:HeritageElement ] ;
+  sh:property [ sh:path tseu:estimateMm ; sh:maxCount 1 ; sh:datatype xsd:decimal ] ;
+  sh:property [ sh:path tseu:estimator ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:validCoreCount ; sh:minCount 1 ; sh:datatype xsd:integer ] ;
+  sh:property [ sh:path prov:wasGeneratedBy ; sh:minCount 1 ; sh:class tseu:EstimationActivity ] .
+
+tseu:EstimationShape a sh:NodeShape ; sh:targetClass tseu:EstimationActivity ;
+  sh:property [ sh:path prov:used ; sh:minCount 1 ; sh:class tseu:RegistrationActivity ] .
+
+tseu:UncertaintyShape a sh:NodeShape ; sh:targetClass tseu:UncertaintyEstimate ;
+  sh:property [ sh:path tseu:standardUncertaintyMm ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:minInclusive 0 ] ;
+  sh:property [ sh:path tseu:uncertaintyMethod ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:assumptions ; sh:minCount 1 ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:class tseu:DisplacementEstimate ] .
+
+tseu:AssessmentShape a sh:NodeShape ; sh:targetClass tseu:ChangeAssessment ;
+  sh:property [ sh:path tseu:decision ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:in ( tseu:significant_change tseu:not_detected tseu:insufficient_observation ) ] ;
+  sh:property [ sh:path tseu:rule ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:methodVersion ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:runId ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 2 ] ;
+  sh:sparql [ a sh:SPARQLConstraint ;
+    sh:message "A significant_change decision needs an estimate whose magnitude exceeds the threshold." ;
+    sh:prefixes tseu:prefixes ;
+    sh:select """
+      SELECT $this WHERE {
+        $this tseu:decision tseu:significant_change ; tseu:thresholdMm ?t ; prov:wasDerivedFrom ?e .
+        ?e a tseu:DisplacementEstimate ; tseu:estimateMm ?d .
+        FILTER (ABS(?d) <= ?t)
+      }""" ] ;
+  sh:sparql [ a sh:SPARQLConstraint ;
+    sh:message "Only an insufficient_observation decision may lack a threshold." ;
+    sh:prefixes tseu:prefixes ;
+    sh:select """
+      SELECT $this WHERE {
+        $this tseu:decision ?dec . FILTER (?dec != tseu:insufficient_observation)
+        FILTER NOT EXISTS { $this tseu:thresholdMm ?t }
+      }""" ] .
+
+tseu:DocumentaryShape a sh:NodeShape ; sh:targetClass tseu:DocumentaryAssertion ;
+  sh:property [ sh:path tseu:aboutElement ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:sourceDocument ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:page ; sh:minCount 1 ; sh:datatype xsd:integer ] ;
+  sh:property [ sh:path tseu:assertionType ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:observedYear ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:interpretationStatus ; sh:minCount 1 ] ;
+  sh:property [ sh:path tseu:sourceType ; sh:minCount 1 ; sh:in ( tseu:documentary ) ] .
+
+tseu:prefixes sh:declare
+  [ sh:prefix "tseu" ; sh:namespace "https://w3id.org/tse-u/ns#"^^xsd:anyURI ] ,
+  [ sh:prefix "prov" ; sh:namespace "http://www.w3.org/ns/prov#"^^xsd:anyURI ] .

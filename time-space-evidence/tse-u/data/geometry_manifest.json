@@ -1,0 +1,36 @@
+{
+ "model": "blender/pagoda_detailed.blend",
+ "source_commit": "61cdaad13c79a6aa9e7dbf3a742d93929cd84de0",
+ "source_sha256": "64637d5316c258064b5b08a6f329c93ce69a8a75e24dbdd982fa8fbfaa75978f",
+ "export_sha256": "2c8b8b8e24024ffb7c0b1ecf52a04bc870e3f7f44381c0fe384d3380d1305b3a",
+ "blender_version": "5.3.1",
+ "cell_m": 0.01,
+ "objects": 126,
+ "triangles": 106552,
+ "unit": "metre",
+ "coordinate_frame": "model frame of pagoda_detailed.blend: z up, faces aligned with the cardinal directions (+x east, +y north), origin at the centre of the ground stone's base",
+ "stations": {
+  "SE": [
+   5.6569,
+   -5.6569,
+   1.6
+  ],
+  "S": [
+   0.0,
+   -8.0,
+   1.6
+  ]
+ },
+ "visible_area_m2": {
+  "SE": 20.857,
+  "S": 13.522
+ },
+ "checks": {
+  "source_hash": true,
+  "unit_width_mm": 2307.7,
+  "unit_ok": true,
+  "records": 122,
+  "stone_objects": 122,
+  "one_to_one": true
+ }
+}

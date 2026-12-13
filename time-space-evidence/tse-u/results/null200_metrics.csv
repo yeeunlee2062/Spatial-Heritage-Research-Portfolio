@@ -1,0 +1,9 @@
+method,mask,rule,pairs,elements,fpr,fpr_ci_low,fpr_ci_high,pairs_with_any_fp,pairs_any_ci_low,pairs_any_ci_high,abstention,coverage_lod95,coverage_calibrated,u_d_median_mm,lod95_median_mm,mdb80_median_mm
+point_to_plane,all,fixed_5mm,200,5200,0,0,0,0,0,0.01885,0,0.704,0.9842,0.08795,0.1724,0.2464
+point_to_plane,all,fixed_fpr,200,5200,0,0,0,0,0,0.01885,0,0.704,0.9842,0.08795,0.1724,0.2464
+point_to_plane,all,lod95,200,5200,0.296,0.2733,0.3175,0.995,0.9722,0.9991,0,0.704,0.9842,0.08795,0.1724,0.2464
+point_to_plane,all,calibrated_uncertainty,200,5200,0.01577,0.01115,0.02038,0.24,0.1861,0.3037,0,0.704,0.9842,0.08795,0.1724,0.2464
+point_to_plane,stable,fixed_5mm,200,5200,0,0,0,0,0,0.01885,0,0.4163,0.9835,0.2113,0.4141,0.5921
+point_to_plane,stable,fixed_fpr,200,5200,0,0,0,0,0,0.01885,0,0.4163,0.9835,0.2113,0.4141,0.5921
+point_to_plane,stable,lod95,200,5200,0.5837,0.5446,0.6225,0.97,0.9361,0.9862,0,0.4163,0.9835,0.2113,0.4141,0.5921
+point_to_plane,stable,calibrated_uncertainty,200,5200,0.01654,0.008269,0.02577,0.08,0.04984,0.126,0,0.4163,0.9835,0.2113,0.4141,0.5921

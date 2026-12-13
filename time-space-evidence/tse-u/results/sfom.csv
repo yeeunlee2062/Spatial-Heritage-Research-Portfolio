@@ -1,0 +1,263 @@
+evidence_id,source_kind,element,feature,epoch,relation,provenance
+R2016:p185:MGP_B1__E__1:crack,documentary_measured,MGP_B1__E__1,damage_ratio:crack,2016,direct,R2016 p.185
+R2016:p185:MGP_B1__E__1:exfoliation,documentary_measured,MGP_B1__E__1,damage_ratio:exfoliation,2016,direct,R2016 p.185
+R2016:p185:MGP_B1__E__1:spalling,documentary_measured,MGP_B1__E__1,damage_ratio:spalling,2016,direct,R2016 p.185
+R2016:p185:MGP_B1__E__1:loss,documentary_measured,MGP_B1__E__1,damage_ratio:loss,2016,direct,R2016 p.185
+R2016:p185:MGP_B1__E__1:black_crust,documentary_measured,MGP_B1__E__1,damage_ratio:black_crust,2016,direct,R2016 p.185
+R2016:p185:MGP_B1__E__1:efflorescence,documentary_measured,MGP_B1__E__1,damage_ratio:efflorescence,2016,direct,R2016 p.185
+R2016:p185:MGP_B1__E__1:soil,documentary_measured,MGP_B1__E__1,damage_ratio:soil,2016,direct,R2016 p.185
+R2016:p185:MGP_B1__E__1:biological,documentary_measured,MGP_B1__E__1,damage_ratio:biological,2016,direct,R2016 p.185
+R2016:p185:MGP_B2__E__1:crack,documentary_measured,MGP_B2__E__1,damage_ratio:crack,2016,direct,R2016 p.185
+R2016:p185:MGP_B2__E__1:exfoliation,documentary_measured,MGP_B2__E__1,damage_ratio:exfoliation,2016,direct,R2016 p.185
+R2016:p185:MGP_B2__E__1:spalling,documentary_measured,MGP_B2__E__1,damage_ratio:spalling,2016,direct,R2016 p.185
+R2016:p185:MGP_B2__E__1:loss,documentary_measured,MGP_B2__E__1,damage_ratio:loss,2016,direct,R2016 p.185
+R2016:p185:MGP_B2__E__1:black_crust,documentary_measured,MGP_B2__E__1,damage_ratio:black_crust,2016,direct,R2016 p.185
+R2016:p185:MGP_B2__E__1:efflorescence,documentary_measured,MGP_B2__E__1,damage_ratio:efflorescence,2016,direct,R2016 p.185
+R2016:p185:MGP_B2__E__1:soil,documentary_measured,MGP_B2__E__1,damage_ratio:soil,2016,direct,R2016 p.185
+R2016:p185:MGP_B2__E__1:biological,documentary_measured,MGP_B2__E__1,damage_ratio:biological,2016,direct,R2016 p.185
+R2016:p185:MGP_R2__E__1:crack,documentary_measured,MGP_R2__E__1,damage_ratio:crack,2016,direct,R2016 p.185
+R2016:p185:MGP_R2__E__1:exfoliation,documentary_measured,MGP_R2__E__1,damage_ratio:exfoliation,2016,direct,R2016 p.185
+R2016:p185:MGP_R2__E__1:spalling,documentary_measured,MGP_R2__E__1,damage_ratio:spalling,2016,direct,R2016 p.185
+R2016:p185:MGP_R2__E__1:loss,documentary_measured,MGP_R2__E__1,damage_ratio:loss,2016,direct,R2016 p.185
+R2016:p185:MGP_R2__E__1:black_crust,documentary_measured,MGP_R2__E__1,damage_ratio:black_crust,2016,direct,R2016 p.185
+R2016:p185:MGP_R2__E__1:efflorescence,documentary_measured,MGP_R2__E__1,damage_ratio:efflorescence,2016,direct,R2016 p.185
+R2016:p185:MGP_R2__E__1:soil,documentary_measured,MGP_R2__E__1,damage_ratio:soil,2016,direct,R2016 p.185
+R2016:p185:MGP_R2__E__1:biological,documentary_measured,MGP_R2__E__1,damage_ratio:biological,2016,direct,R2016 p.185
+R2016:p185:MGP_B3__E__1:crack,documentary_measured,MGP_B3__E__1,damage_ratio:crack,2016,direct,R2016 p.185
+R2016:p185:MGP_B3__E__1:exfoliation,documentary_measured,MGP_B3__E__1,damage_ratio:exfoliation,2016,direct,R2016 p.185
+R2016:p185:MGP_B3__E__1:spalling,documentary_measured,MGP_B3__E__1,damage_ratio:spalling,2016,direct,R2016 p.185
+R2016:p185:MGP_B3__E__1:loss,documentary_measured,MGP_B3__E__1,damage_ratio:loss,2016,direct,R2016 p.185
+R2016:p185:MGP_B3__E__1:black_crust,documentary_measured,MGP_B3__E__1,damage_ratio:black_crust,2016,direct,R2016 p.185
+R2016:p185:MGP_B3__E__1:efflorescence,documentary_measured,MGP_B3__E__1,damage_ratio:efflorescence,2016,direct,R2016 p.185
+R2016:p185:MGP_B3__E__1:soil,documentary_measured,MGP_B3__E__1,damage_ratio:soil,2016,direct,R2016 p.185
+R2016:p185:MGP_B3__E__1:biological,documentary_measured,MGP_B3__E__1,damage_ratio:biological,2016,direct,R2016 p.185
+R2016:p185:MGP_B4__E__1:crack,documentary_measured,MGP_B4__E__1,damage_ratio:crack,2016,direct,R2016 p.185
+R2016:p185:MGP_B4__E__1:exfoliation,documentary_measured,MGP_B4__E__1,damage_ratio:exfoliation,2016,direct,R2016 p.185
+R2016:p185:MGP_B4__E__1:spalling,documentary_measured,MGP_B4__E__1,damage_ratio:spalling,2016,direct,R2016 p.185
+R2016:p185:MGP_B4__E__1:loss,documentary_measured,MGP_B4__E__1,damage_ratio:loss,2016,direct,R2016 p.185
+R2016:p185:MGP_B4__E__1:black_crust,documentary_measured,MGP_B4__E__1,damage_ratio:black_crust,2016,direct,R2016 p.185
+R2016:p185:MGP_B4__E__1:efflorescence,documentary_measured,MGP_B4__E__1,damage_ratio:efflorescence,2016,direct,R2016 p.185
+R2016:p185:MGP_B4__E__1:soil,documentary_measured,MGP_B4__E__1,damage_ratio:soil,2016,direct,R2016 p.185
+R2016:p185:MGP_B4__E__1:biological,documentary_measured,MGP_B4__E__1,damage_ratio:biological,2016,direct,R2016 p.185
+R2016:p185:MGP_R4__E__1:crack,documentary_measured,MGP_R4__E__1,damage_ratio:crack,2016,direct,R2016 p.185
+R2016:p185:MGP_R4__E__1:exfoliation,documentary_measured,MGP_R4__E__1,damage_ratio:exfoliation,2016,direct,R2016 p.185
+R2016:p185:MGP_R4__E__1:spalling,documentary_measured,MGP_R4__E__1,damage_ratio:spalling,2016,direct,R2016 p.185
+R2016:p185:MGP_R4__E__1:loss,documentary_measured,MGP_R4__E__1,damage_ratio:loss,2016,direct,R2016 p.185
+R2016:p185:MGP_R4__E__1:black_crust,documentary_measured,MGP_R4__E__1,damage_ratio:black_crust,2016,direct,R2016 p.185
+R2016:p185:MGP_R4__E__1:efflorescence,documentary_measured,MGP_R4__E__1,damage_ratio:efflorescence,2016,direct,R2016 p.185
+R2016:p185:MGP_R4__E__1:soil,documentary_measured,MGP_R4__E__1,damage_ratio:soil,2016,direct,R2016 p.185
+R2016:p185:MGP_R4__E__1:biological,documentary_measured,MGP_R4__E__1,damage_ratio:biological,2016,direct,R2016 p.185
+R2016:p185:MGP_B5__E__1:crack,documentary_measured,MGP_B5__E__1,damage_ratio:crack,2016,direct,R2016 p.185
+R2016:p185:MGP_B5__E__1:exfoliation,documentary_measured,MGP_B5__E__1,damage_ratio:exfoliation,2016,direct,R2016 p.185
+R2016:p185:MGP_B5__E__1:spalling,documentary_measured,MGP_B5__E__1,damage_ratio:spalling,2016,direct,R2016 p.185
+R2016:p185:MGP_B5__E__1:loss,documentary_measured,MGP_B5__E__1,damage_ratio:loss,2016,direct,R2016 p.185
+R2016:p185:MGP_B5__E__1:black_crust,documentary_measured,MGP_B5__E__1,damage_ratio:black_crust,2016,direct,R2016 p.185
+R2016:p185:MGP_B5__E__1:efflorescence,documentary_measured,MGP_B5__E__1,damage_ratio:efflorescence,2016,direct,R2016 p.185
+R2016:p185:MGP_B5__E__1:soil,documentary_measured,MGP_B5__E__1,damage_ratio:soil,2016,direct,R2016 p.185
+R2016:p185:MGP_B5__E__1:biological,documentary_measured,MGP_B5__E__1,damage_ratio:biological,2016,direct,R2016 p.185
+R2016:p187:MGP_B1__S__1:crack,documentary_measured,MGP_B1__S__1,damage_ratio:crack,2016,direct,R2016 p.187
+R2016:p187:MGP_B1__S__1:exfoliation,documentary_measured,MGP_B1__S__1,damage_ratio:exfoliation,2016,direct,R2016 p.187
+R2016:p187:MGP_B1__S__1:spalling,documentary_measured,MGP_B1__S__1,damage_ratio:spalling,2016,direct,R2016 p.187
+R2016:p187:MGP_B1__S__1:loss,documentary_measured,MGP_B1__S__1,damage_ratio:loss,2016,direct,R2016 p.187
+R2016:p187:MGP_B1__S__1:black_crust,documentary_measured,MGP_B1__S__1,damage_ratio:black_crust,2016,direct,R2016 p.187
+R2016:p187:MGP_B1__S__1:efflorescence,documentary_measured,MGP_B1__S__1,damage_ratio:efflorescence,2016,direct,R2016 p.187
+R2016:p187:MGP_B1__S__1:soil,documentary_measured,MGP_B1__S__1,damage_ratio:soil,2016,direct,R2016 p.187
+R2016:p187:MGP_B1__S__1:biological,documentary_measured,MGP_B1__S__1,damage_ratio:biological,2016,direct,R2016 p.187
+R2016:p187:MGP_B2__S__1:crack,documentary_measured,MGP_B2__S__1,damage_ratio:crack,2016,direct,R2016 p.187
+R2016:p187:MGP_B2__S__1:exfoliation,documentary_measured,MGP_B2__S__1,damage_ratio:exfoliation,2016,direct,R2016 p.187
+R2016:p187:MGP_B2__S__1:spalling,documentary_measured,MGP_B2__S__1,damage_ratio:spalling,2016,direct,R2016 p.187
+R2016:p187:MGP_B2__S__1:loss,documentary_measured,MGP_B2__S__1,damage_ratio:loss,2016,direct,R2016 p.187
+R2016:p187:MGP_B2__S__1:black_crust,documentary_measured,MGP_B2__S__1,damage_ratio:black_crust,2016,direct,R2016 p.187
+R2016:p187:MGP_B2__S__1:efflorescence,documentary_measured,MGP_B2__S__1,damage_ratio:efflorescence,2016,direct,R2016 p.187
+R2016:p187:MGP_B2__S__1:soil,documentary_measured,MGP_B2__S__1,damage_ratio:soil,2016,direct,R2016 p.187
+R2016:p187:MGP_B2__S__1:biological,documentary_measured,MGP_B2__S__1,damage_ratio:biological,2016,direct,R2016 p.187
+R2016:p187:MGP_R2__S__1:crack,documentary_measured,MGP_R2__S__1,damage_ratio:crack,2016,direct,R2016 p.187
+R2016:p187:MGP_R2__S__1:exfoliation,documentary_measured,MGP_R2__S__1,damage_ratio:exfoliation,2016,direct,R2016 p.187
+R2016:p187:MGP_R2__S__1:spalling,documentary_measured,MGP_R2__S__1,damage_ratio:spalling,2016,direct,R2016 p.187
+R2016:p187:MGP_R2__S__1:loss,documentary_measured,MGP_R2__S__1,damage_ratio:loss,2016,direct,R2016 p.187
+R2016:p187:MGP_R2__S__1:black_crust,documentary_measured,MGP_R2__S__1,damage_ratio:black_crust,2016,direct,R2016 p.187
+R2016:p187:MGP_R2__S__1:efflorescence,documentary_measured,MGP_R2__S__1,damage_ratio:efflorescence,2016,direct,R2016 p.187
+R2016:p187:MGP_R2__S__1:soil,documentary_measured,MGP_R2__S__1,damage_ratio:soil,2016,direct,R2016 p.187
+R2016:p187:MGP_R2__S__1:biological,documentary_measured,MGP_R2__S__1,damage_ratio:biological,2016,direct,R2016 p.187
+R2016:p187:MGP_B3__S__1:crack,documentary_measured,MGP_B3__S__1,damage_ratio:crack,2016,direct,R2016 p.187
+R2016:p187:MGP_B3__S__1:exfoliation,documentary_measured,MGP_B3__S__1,damage_ratio:exfoliation,2016,direct,R2016 p.187
+R2016:p187:MGP_B3__S__1:spalling,documentary_measured,MGP_B3__S__1,damage_ratio:spalling,2016,direct,R2016 p.187
+R2016:p187:MGP_B3__S__1:loss,documentary_measured,MGP_B3__S__1,damage_ratio:loss,2016,direct,R2016 p.187
+R2016:p187:MGP_B3__S__1:black_crust,documentary_measured,MGP_B3__S__1,damage_ratio:black_crust,2016,direct,R2016 p.187
+R2016:p187:MGP_B3__S__1:efflorescence,documentary_measured,MGP_B3__S__1,damage_ratio:efflorescence,2016,direct,R2016 p.187
+R2016:p187:MGP_B3__S__1:soil,documentary_measured,MGP_B3__S__1,damage_ratio:soil,2016,direct,R2016 p.187
+R2016:p187:MGP_B3__S__1:biological,documentary_measured,MGP_B3__S__1,damage_ratio:biological,2016,direct,R2016 p.187
+R2016:p187:MGP_B4__S__1:crack,documentary_measured,MGP_B4__S__1,damage_ratio:crack,2016,direct,R2016 p.187
+R2016:p187:MGP_B4__S__1:exfoliation,documentary_measured,MGP_B4__S__1,damage_ratio:exfoliation,2016,direct,R2016 p.187
+R2016:p187:MGP_B4__S__1:spalling,documentary_measured,MGP_B4__S__1,damage_ratio:spalling,2016,direct,R2016 p.187
+R2016:p187:MGP_B4__S__1:loss,documentary_measured,MGP_B4__S__1,damage_ratio:loss,2016,direct,R2016 p.187
+R2016:p187:MGP_B4__S__1:black_crust,documentary_measured,MGP_B4__S__1,damage_ratio:black_crust,2016,direct,R2016 p.187
+R2016:p187:MGP_B4__S__1:efflorescence,documentary_measured,MGP_B4__S__1,damage_ratio:efflorescence,2016,direct,R2016 p.187
+R2016:p187:MGP_B4__S__1:soil,documentary_measured,MGP_B4__S__1,damage_ratio:soil,2016,direct,R2016 p.187
+R2016:p187:MGP_B4__S__1:biological,documentary_measured,MGP_B4__S__1,damage_ratio:biological,2016,direct,R2016 p.187
+R2016:p187:MGP_R4__S__1:crack,documentary_measured,MGP_R4__S__1,damage_ratio:crack,2016,direct,R2016 p.187
+R2016:p187:MGP_R4__S__1:exfoliation,documentary_measured,MGP_R4__S__1,damage_ratio:exfoliation,2016,direct,R2016 p.187
+R2016:p187:MGP_R4__S__1:spalling,documentary_measured,MGP_R4__S__1,damage_ratio:spalling,2016,direct,R2016 p.187
+R2016:p187:MGP_R4__S__1:loss,documentary_measured,MGP_R4__S__1,damage_ratio:loss,2016,direct,R2016 p.187
+R2016:p187:MGP_R4__S__1:black_crust,documentary_measured,MGP_R4__S__1,damage_ratio:black_crust,2016,direct,R2016 p.187
+R2016:p187:MGP_R4__S__1:efflorescence,documentary_measured,MGP_R4__S__1,damage_ratio:efflorescence,2016,direct,R2016 p.187
+R2016:p187:MGP_R4__S__1:soil,documentary_measured,MGP_R4__S__1,damage_ratio:soil,2016,direct,R2016 p.187
+R2016:p187:MGP_R4__S__1:biological,documentary_measured,MGP_R4__S__1,damage_ratio:biological,2016,direct,R2016 p.187
+R2016:p187:MGP_B5__S__1:crack,documentary_measured,MGP_B5__S__1,damage_ratio:crack,2016,direct,R2016 p.187
+R2016:p187:MGP_B5__S__1:exfoliation,documentary_measured,MGP_B5__S__1,damage_ratio:exfoliation,2016,direct,R2016 p.187
+R2016:p187:MGP_B5__S__1:spalling,documentary_measured,MGP_B5__S__1,damage_ratio:spalling,2016,direct,R2016 p.187
+R2016:p187:MGP_B5__S__1:loss,documentary_measured,MGP_B5__S__1,damage_ratio:loss,2016,direct,R2016 p.187
+R2016:p187:MGP_B5__S__1:black_crust,documentary_measured,MGP_B5__S__1,damage_ratio:black_crust,2016,direct,R2016 p.187
+R2016:p187:MGP_B5__S__1:efflorescence,documentary_measured,MGP_B5__S__1,damage_ratio:efflorescence,2016,direct,R2016 p.187
+R2016:p187:MGP_B5__S__1:soil,documentary_measured,MGP_B5__S__1,damage_ratio:soil,2016,direct,R2016 p.187
+R2016:p187:MGP_B5__S__1:biological,documentary_measured,MGP_B5__S__1,damage_ratio:biological,2016,direct,R2016 p.187
+R1989:MGP_LBD:height,documentary_measured,MGP_LBD,dimension:height,1989,direct,R1989 (R1989 p281; R2016 p125)
+R1989:MGP_LBD:width,documentary_measured,MGP_LBD,dimension:width,1989,direct,R1989 (R1989 p281; R2016 p125)
+R2016:MGP_LBD:height,documentary_measured,MGP_LBD,dimension:height,2016,direct,R2016 (R1989 p281; R2016 p125)
+R2016:MGP_LBD:width,documentary_measured,MGP_LBD,dimension:width,2016,direct,R2016 (R1989 p281; R2016 p125)
+R1989:MGP_LBC:height,documentary_measured,MGP_LBC,dimension:height,1989,direct,R1989 (R1989 p281; R2016 pp125-126)
+R1989:MGP_LBC:width,documentary_measured,MGP_LBC,dimension:width,1989,direct,R1989 (R1989 p281; R2016 pp125-126)
+R2016:MGP_LBC:height,documentary_measured,MGP_LBC,dimension:height,2016,direct,R2016 (R1989 p281; R2016 pp125-126)
+R2016:MGP_LBC:width,documentary_measured,MGP_LBC,dimension:width,2016,direct,R2016 (R1989 p281; R2016 pp125-126)
+R1989:MGP_UBD:height,documentary_measured,MGP_UBD,dimension:height,1989,conflict,R1989 (R1989 p282; R2016 p128)
+R1989:MGP_UBD:width,documentary_measured,MGP_UBD,dimension:width,1989,direct,R1989 (R1989 p282; R2016 p128)
+R2016:MGP_UBD:height,documentary_measured,MGP_UBD,dimension:height,2016,conflict,R2016 (R1989 p282; R2016 p128)
+R2016:MGP_UBD:width,documentary_measured,MGP_UBD,dimension:width,2016,direct,R2016 (R1989 p282; R2016 p128)
+R1989:MGP_B1:height,documentary_measured,MGP_B1,dimension:height,1989,conflict,"R1989 (R1989 pp286,297; R2016 p136)"
+R1989:MGP_B1:width,documentary_measured,MGP_B1,dimension:width,1989,direct,"R1989 (R1989 pp286,297; R2016 p136)"
+R2016:MGP_B1:height,documentary_measured,MGP_B1,dimension:height,2016,conflict,"R2016 (R1989 pp286,297; R2016 p136)"
+R2016:MGP_B1:width,documentary_measured,MGP_B1,dimension:width,2016,direct,"R2016 (R1989 pp286,297; R2016 p136)"
+R1989:MGP_R1:height,documentary_measured,MGP_R1,dimension:height,1989,direct,"R1989 (R1989 pp290,297; R2016 pp133,137)"
+R1989:MGP_R1:width,documentary_measured,MGP_R1,dimension:width,1989,direct,"R1989 (R1989 pp290,297; R2016 pp133,137)"
+R2016:MGP_R1:height,documentary_measured,MGP_R1,dimension:height,2016,direct,"R2016 (R1989 pp290,297; R2016 pp133,137)"
+R2016:MGP_R1:width,documentary_measured,MGP_R1,dimension:width,2016,direct,"R2016 (R1989 pp290,297; R2016 pp133,137)"
+R1989:MGP_B2:height,documentary_measured,MGP_B2,dimension:height,1989,direct,R1989 (R1989 p297; R2016 pp139-140)
+R1989:MGP_B2:width,documentary_measured,MGP_B2,dimension:width,1989,direct,R1989 (R1989 p297; R2016 pp139-140)
+R2016:MGP_B2:height,documentary_measured,MGP_B2,dimension:height,2016,direct,R2016 (R1989 p297; R2016 pp139-140)
+R2016:MGP_B2:width,documentary_measured,MGP_B2,dimension:width,2016,direct,R2016 (R1989 p297; R2016 pp139-140)
+R1989:MGP_R2:height,documentary_measured,MGP_R2,dimension:height,1989,direct,"R1989 (R1989 p297; R2016 pp133,142)"
+R1989:MGP_R2:width,documentary_measured,MGP_R2,dimension:width,1989,direct,"R1989 (R1989 p297; R2016 pp133,142)"
+R2016:MGP_R2:height,documentary_measured,MGP_R2,dimension:height,2016,direct,"R2016 (R1989 p297; R2016 pp133,142)"
+R2016:MGP_R2:width,documentary_measured,MGP_R2,dimension:width,2016,direct,"R2016 (R1989 p297; R2016 pp133,142)"
+R1989:MGP_B3:height,documentary_measured,MGP_B3,dimension:height,1989,direct,R1989 (R1989 p297; R2016 p143)
+R1989:MGP_B3:width,documentary_measured,MGP_B3,dimension:width,1989,direct,R1989 (R1989 p297; R2016 p143)
+R2016:MGP_B3:height,documentary_measured,MGP_B3,dimension:height,2016,direct,R2016 (R1989 p297; R2016 p143)
+R2016:MGP_B3:width,documentary_measured,MGP_B3,dimension:width,2016,direct,R2016 (R1989 p297; R2016 p143)
+R1989:MGP_B4:height,documentary_measured,MGP_B4,dimension:height,1989,direct,R1989 (R1989 p297; R2016 pp148-149)
+R1989:MGP_B4:width,documentary_measured,MGP_B4,dimension:width,1989,direct,R1989 (R1989 p297; R2016 pp148-149)
+R2016:MGP_B4:height,documentary_measured,MGP_B4,dimension:height,2016,direct,R2016 (R1989 p297; R2016 pp148-149)
+R2016:MGP_B4:width,documentary_measured,MGP_B4,dimension:width,2016,direct,R2016 (R1989 p297; R2016 pp148-149)
+R1989:MGP_R4:height,documentary_measured,MGP_R4,dimension:height,1989,direct,"R1989 (R1989 p297; R2016 pp133,152)"
+R1989:MGP_R4:width,documentary_measured,MGP_R4,dimension:width,1989,direct,"R1989 (R1989 p297; R2016 pp133,152)"
+R2016:MGP_R4:height,documentary_measured,MGP_R4,dimension:height,2016,direct,"R2016 (R1989 p297; R2016 pp133,152)"
+R2016:MGP_R4:width,documentary_measured,MGP_R4,dimension:width,2016,direct,"R2016 (R1989 p297; R2016 pp133,152)"
+R1989:MGP_B5:height,documentary_measured,MGP_B5,dimension:height,1989,direct,R1989 (R1989 p297; R2016 pp153-154)
+R1989:MGP_B5:width,documentary_measured,MGP_B5,dimension:width,1989,direct,R1989 (R1989 p297; R2016 pp153-154)
+R2016:MGP_B5:height,documentary_measured,MGP_B5,dimension:height,2016,direct,R2016 (R1989 p297; R2016 pp153-154)
+R2016:MGP_B5:width,documentary_measured,MGP_B5,dimension:width,2016,direct,R2016 (R1989 p297; R2016 pp153-154)
+model:exposure:MGP_B1__E:WDR,modelled,MGP_B1__E,exposure:WDR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B1__E:IRR,modelled,MGP_B1__E,exposure:IRR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B1__E:WFT,modelled,MGP_B1__E,exposure:WFT,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B1__E:DAMP,modelled,MGP_B1__E,exposure:DAMP,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B1__S:WDR,modelled,MGP_B1__S,exposure:WDR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B1__S:IRR,modelled,MGP_B1__S,exposure:IRR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B1__S:WFT,modelled,MGP_B1__S,exposure:WFT,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B1__S:DAMP,modelled,MGP_B1__S,exposure:DAMP,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B2__E:WDR,modelled,MGP_B2__E,exposure:WDR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B2__E:IRR,modelled,MGP_B2__E,exposure:IRR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B2__E:WFT,modelled,MGP_B2__E,exposure:WFT,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B2__E:DAMP,modelled,MGP_B2__E,exposure:DAMP,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B2__S:WDR,modelled,MGP_B2__S,exposure:WDR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B2__S:IRR,modelled,MGP_B2__S,exposure:IRR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B2__S:WFT,modelled,MGP_B2__S,exposure:WFT,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B2__S:DAMP,modelled,MGP_B2__S,exposure:DAMP,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B3__E:WDR,modelled,MGP_B3__E,exposure:WDR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B3__E:IRR,modelled,MGP_B3__E,exposure:IRR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B3__E:WFT,modelled,MGP_B3__E,exposure:WFT,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B3__E:DAMP,modelled,MGP_B3__E,exposure:DAMP,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B3__S:WDR,modelled,MGP_B3__S,exposure:WDR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B3__S:IRR,modelled,MGP_B3__S,exposure:IRR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B3__S:WFT,modelled,MGP_B3__S,exposure:WFT,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B3__S:DAMP,modelled,MGP_B3__S,exposure:DAMP,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B4__E:WDR,modelled,MGP_B4__E,exposure:WDR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B4__E:IRR,modelled,MGP_B4__E,exposure:IRR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B4__E:WFT,modelled,MGP_B4__E,exposure:WFT,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B4__E:DAMP,modelled,MGP_B4__E,exposure:DAMP,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B4__S:WDR,modelled,MGP_B4__S,exposure:WDR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B4__S:IRR,modelled,MGP_B4__S,exposure:IRR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B4__S:WFT,modelled,MGP_B4__S,exposure:WFT,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B4__S:DAMP,modelled,MGP_B4__S,exposure:DAMP,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B5__E:WDR,modelled,MGP_B5__E,exposure:WDR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B5__E:IRR,modelled,MGP_B5__E,exposure:IRR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B5__E:WFT,modelled,MGP_B5__E,exposure:WFT,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B5__E:DAMP,modelled,MGP_B5__E,exposure:DAMP,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B5__S:WDR,modelled,MGP_B5__S,exposure:WDR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B5__S:IRR,modelled,MGP_B5__S,exposure:IRR,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B5__S:WFT,modelled,MGP_B5__S,exposure:WFT,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+model:exposure:MGP_B5__S:DAMP,modelled,MGP_B5__S,exposure:DAMP,1991-2015,direct,HBIM_3D_visualization exposure model (ERA5 reanalysis and ray casting)
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B1__E__1,synthetic_observation,MGP_B1__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B1__S__1,synthetic_observation,MGP_B1__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B3__E__1,synthetic_observation,MGP_B3__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B3__S__1,synthetic_observation,MGP_B3__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R2__E__1,synthetic_observation,MGP_R2__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R2__S__1,synthetic_observation,MGP_R2__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R4__E__1,synthetic_observation,MGP_R4__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R4__S__1,synthetic_observation,MGP_R4__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B1__E__1,synthetic_observation,MGP_B1__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B1__S__1,synthetic_observation,MGP_B1__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B3__E__1,synthetic_observation,MGP_B3__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B3__S__1,synthetic_observation,MGP_B3__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R2__E__1,synthetic_observation,MGP_R2__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R2__S__1,synthetic_observation,MGP_R2__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R4__E__1,synthetic_observation,MGP_R4__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R4__S__1,synthetic_observation,MGP_R4__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B1__E__1,synthetic_observation,MGP_B1__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B1__S__1,synthetic_observation,MGP_B1__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B3__E__1,synthetic_observation,MGP_B3__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B3__S__1,synthetic_observation,MGP_B3__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R2__E__1,synthetic_observation,MGP_R2__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R2__S__1,synthetic_observation,MGP_R2__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R4__E__1,synthetic_observation,MGP_R4__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R4__S__1,synthetic_observation,MGP_R4__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B1__E__1,synthetic_observation,MGP_B1__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B1__S__1,synthetic_observation,MGP_B1__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B3__E__1,synthetic_observation,MGP_B3__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_B3__S__1,synthetic_observation,MGP_B3__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R2__E__1,synthetic_observation,MGP_R2__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R2__S__1,synthetic_observation,MGP_R2__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R4__E__1,synthetic_observation,MGP_R4__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0_p:point_to_plane:stable:MGP_R4__S__1,synthetic_observation,MGP_R4__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B1__E__1,synthetic_observation,MGP_B1__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B1__S__1,synthetic_observation,MGP_B1__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B3__E__1,synthetic_observation,MGP_B3__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B3__S__1,synthetic_observation,MGP_B3__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R2__E__1,synthetic_observation,MGP_R2__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R2__S__1,synthetic_observation,MGP_R2__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R4__E__1,synthetic_observation,MGP_R4__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R4__S__1,synthetic_observation,MGP_R4__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d0_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B1__E__1,synthetic_observation,MGP_B1__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B1__S__1,synthetic_observation,MGP_B1__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B3__E__1,synthetic_observation,MGP_B3__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B3__S__1,synthetic_observation,MGP_B3__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R2__E__1,synthetic_observation,MGP_R2__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R2__S__1,synthetic_observation,MGP_R2__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R4__E__1,synthetic_observation,MGP_R4__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R4__S__1,synthetic_observation,MGP_R4__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d2_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B1__E__1,synthetic_observation,MGP_B1__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B1__S__1,synthetic_observation,MGP_B1__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B3__E__1,synthetic_observation,MGP_B3__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B3__S__1,synthetic_observation,MGP_B3__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R2__E__1,synthetic_observation,MGP_R2__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R2__S__1,synthetic_observation,MGP_R2__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R4__E__1,synthetic_observation,MGP_R4__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R4__S__1,synthetic_observation,MGP_R4__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d5_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B1__E__1,synthetic_observation,MGP_B1__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B1__S__1,synthetic_observation,MGP_B1__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B3__E__1,synthetic_observation,MGP_B3__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_B3__S__1,synthetic_observation,MGP_B3__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R2__E__1,synthetic_observation,MGP_R2__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R2__S__1,synthetic_observation,MGP_R2__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R4__E__1,synthetic_observation,MGP_R4__E__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+run:test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p:point_to_plane:stable:MGP_R4__S__1,synthetic_observation,MGP_R4__S__1,normal_displacement,t0/t1,direct,"run test_SE_s2000_d10_nor_rig_n2_r1_o0.3_p, config 7f08ebeb286a86c3"
+analogy:MGP_B2__S__1->MGP_B2__E__1:spalling,documentary_measured,MGP_B2__E__1,damage_ratio:spalling,2016,analogy,"R2016 p.187 (neighbouring face, by analogy)"
+analogy:MGP_B4__S__1->MGP_B4__E__1:biological,documentary_measured,MGP_B4__E__1,damage_ratio:biological,2016,analogy,"R2016 p.187 (neighbouring face, by analogy)"

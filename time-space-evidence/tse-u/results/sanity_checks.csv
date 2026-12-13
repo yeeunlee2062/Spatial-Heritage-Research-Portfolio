@@ -1,0 +1,13 @@
+case,method,mask,median_abs_err_mm,max_abs_err_mm,rot_err_deg_max,err_targets_max_mm
+identity,point_to_plane,all,0.0221,0.1287,0.0009,0.0508
+identity,point_to_plane,stable,0.0300,0.1016,0.0009,0.1850
+identity,point_to_point,all,0.0093,0.1005,0.0009,0.0491
+identity,point_to_point,stable,0.0518,0.1725,0.0021,0.2048
+known_shift,point_to_plane,all,5.0078,7.4103,0.0817,10.5066
+known_shift,point_to_plane,stable,0.0443,0.1639,0.0017,0.2404
+known_shift,point_to_point,all,2.2959,3.4313,0.0362,4.8027
+known_shift,point_to_point,stable,0.0383,0.3552,0.0038,0.3035
+known_transform,point_to_plane,all,0.0748,0.1798,0.0024,0.2192
+known_transform,point_to_plane,stable,0.3218,0.8199,0.0102,1.1288
+known_transform,point_to_point,all,1.9365,5.2172,0.2470,7.6826
+known_transform,point_to_point,stable,5.6164,13.1944,0.3289,17.0824

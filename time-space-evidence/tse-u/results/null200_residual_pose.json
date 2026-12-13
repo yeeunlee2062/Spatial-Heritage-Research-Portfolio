@@ -1,0 +1,36 @@
+{
+ "pairs": 200,
+ "frame": "model frame: x east, y north, z up",
+ "residual_rotation_mdeg_mean": [
+  6.58,
+  6.97,
+  0.17
+ ],
+ "residual_rotation_mdeg_sd": [
+  11.08,
+  10.82,
+  5.44
+ ],
+ "residual_rotation_mdeg_se_of_mean": [
+  0.78,
+  0.77,
+  0.38
+ ],
+ "residual_translation_mm_mean": [
+  -0.079,
+  0.057,
+  -0.061
+ ],
+ "residual_translation_mm_sd": [
+  0.16,
+  0.165,
+  0.322
+ ],
+ "corr_residual_vs_applied_rotation": [
+  -0.039,
+  0.039,
+  0.109
+ ],
+ "error_variance_mm2": 0.5988,
+ "variance_of_pair_mean_error_mm2": 0.315
+}

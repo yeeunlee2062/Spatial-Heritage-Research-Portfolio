@@ -1,0 +1,17 @@
+geometry,rank,condition_median,rot_err_deg_median,err_probe_mm_median,weak_translation,weak_rotation,part,truth,singular_values,true_norm_mm,observable_norm_mm,vector_error_mm_median,normal_displacements_mm
+corner,6,3.956,0.007708,0.1365,"[-0.39, -0.11, -0.48]","[-0.43, 0.61, 0.23]",registration,,,,,,
+rough_patch,6,65.12,0.001508,0.0207,"[0.67, 0.01, -0.0]","[0.0, -0.0, -0.74]",registration,,,,,,
+single_plane,3,6.006e+303,0.06641,8.941,"[1.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",registration,,,,,,
+two_planes,5,6.763e+16,0.00255,5.406,"[1.0, 0.0, -0.0]","[0.0, 0.0, -0.0]",registration,,,,,,
+one_face,1,,,,,,block_translation,normal,[1.0],5,5,0.3915,[5.0]
+one_face,1,,,,,,block_translation,tangent,[1.0],5,0,5.015,[0.0]
+one_face,1,,,,,,block_translation,oblique,[1.0],5,3.536,3.557,[3.536]
+one_face,1,,,,,,block_translation,vertical,[1.0],5,0,5.015,[0.0]
+two_faces,2,,,,,,block_translation,normal,"[1.0, 1.0]",5,5,0.5936,"[5.0, 0.0]"
+two_faces,2,,,,,,block_translation,tangent,"[1.0, 1.0]",5,5,0.5936,"[0.0, 5.0]"
+two_faces,2,,,,,,block_translation,oblique,"[1.0, 1.0]",5,5,0.5936,"[3.536, 3.536]"
+two_faces,2,,,,,,block_translation,vertical,"[1.0, 1.0]",5,0,5.035,"[0.0, 0.0]"
+three_faces,3,,,,,,block_translation,normal,"[1.0, 1.0, 1.0]",5,5,0.7793,"[5.0, 0.0, 0.0]"
+three_faces,3,,,,,,block_translation,tangent,"[1.0, 1.0, 1.0]",5,5,0.7793,"[0.0, 5.0, 0.0]"
+three_faces,3,,,,,,block_translation,oblique,"[1.0, 1.0, 1.0]",5,5,0.7793,"[3.536, 3.536, 0.0]"
+three_faces,3,,,,,,block_translation,vertical,"[1.0, 1.0, 1.0]",5,5,0.7793,"[0.0, 0.0, 5.0]"

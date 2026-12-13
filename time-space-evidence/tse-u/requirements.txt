@@ -1,0 +1,10 @@
+# Python 3.9 or later (tested with 3.9.6 on macOS). Blender 5.3 is needed only to re-export the
+# scan geometry (blender/export_scan_geometry.py); the exported sample is in data/sample/.
+numpy==2.0.2
+scipy==1.13.1
+pandas==2.3.3
+matplotlib==3.9.4
+pyyaml==6.0.2
+rdflib==7.6.0
+pyshacl==0.40.2
+pytest==8.3.4

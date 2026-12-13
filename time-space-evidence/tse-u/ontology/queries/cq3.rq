@@ -1,0 +1,10 @@
+# CQ3 Estimate, uncertainty, threshold and decision of an element, together
+PREFIX tseu: <https://w3id.org/tse-u/ns#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?run ?estimate ?u ?ureg ?threshold ?rule ?decision WHERE {
+  ?a a tseu:ChangeAssessment ; tseu:runId ?run ; tseu:decision ?decision ; tseu:thresholdMm ?threshold ; tseu:rule ?rule ;
+     prov:wasDerivedFrom ?e , ?un .
+  ?e a tseu:DisplacementEstimate ; tseu:estimateMm ?estimate ; tseu:aboutElement/tseu:canonicalId "MGP_B3__E__1" .
+  ?un a tseu:UncertaintyEstimate ; tseu:standardUncertaintyMm ?u ; tseu:registrationComponentMm ?ureg .
+} ORDER BY ?run

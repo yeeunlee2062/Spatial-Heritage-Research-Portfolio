@@ -1,0 +1,123 @@
+model_object,survey_member,face,piece,pieces_on_face,damage_doc,damage_page,graph_iri,exposure_surface,storey_level,physical_stone_status,role_SE,main_face_visible_m2_SE,role_S,main_face_visible_m2_S
+MGP_B1__E__1,MGP_B1,E,1,1,R2016,185,hcd:pc_MGP_B1_E_1,MGP_B1__E,1F,one record per face; whether the four face records describe one physical stone is not established,target,0.7892,context,0.0
+MGP_B1__N__1,MGP_B1,N,1,1,R2016,188,hcd:pc_MGP_B1_N_1,MGP_B1__N,1F,one record per face; whether the four face records describe one physical stone is not established,none,0.0,none,0.0
+MGP_B1__S__1,MGP_B1,S,1,1,R2016,187,hcd:pc_MGP_B1_S_1,MGP_B1__S,1F,one record per face; whether the four face records describe one physical stone is not established,target,0.8018,target,0.8083
+MGP_B1__W__1,MGP_B1,W,1,1,R2016,186,hcd:pc_MGP_B1_W_1,MGP_B1__W,1F,one record per face; whether the four face records describe one physical stone is not established,none,0.0,context,0.0
+MGP_B2__E__1,MGP_B2,E,1,1,R2016,185,hcd:pc_MGP_B2_E_1,MGP_B2__E,2F,one record per face; whether the four face records describe one physical stone is not established,target,0.4321,context,0.0
+MGP_B2__N__1,MGP_B2,N,1,1,R2016,188,hcd:pc_MGP_B2_N_1,MGP_B2__N,2F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,none,0.0
+MGP_B2__S__1,MGP_B2,S,1,1,R2016,187,hcd:pc_MGP_B2_S_1,MGP_B2__S,2F,one record per face; whether the four face records describe one physical stone is not established,target,0.4329,target,0.4664
+MGP_B2__W__1,MGP_B2,W,1,1,R2016,186,hcd:pc_MGP_B2_W_1,MGP_B2__W,2F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_B3__E__1,MGP_B3,E,1,1,R2016,185,hcd:pc_MGP_B3_E_1,MGP_B3__E,3F,one record per face; whether the four face records describe one physical stone is not established,target,0.3689,context,0.0
+MGP_B3__N__1,MGP_B3,N,1,1,R2016,188,hcd:pc_MGP_B3_N_1,MGP_B3__N,3F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,none,0.0
+MGP_B3__S__1,MGP_B3,S,1,1,R2016,187,hcd:pc_MGP_B3_S_1,MGP_B3__S,3F,one record per face; whether the four face records describe one physical stone is not established,target,0.3689,target,0.3929
+MGP_B3__W__1,MGP_B3,W,1,1,R2016,186,hcd:pc_MGP_B3_W_1,MGP_B3__W,3F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_B4__E__1,MGP_B4,E,1,1,R2016,185,hcd:pc_MGP_B4_E_1,MGP_B4__E,4F,one record per face; whether the four face records describe one physical stone is not established,target,0.2928,context,0.0
+MGP_B4__N__1,MGP_B4,N,1,1,R2016,188,hcd:pc_MGP_B4_N_1,MGP_B4__N,4F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,none,0.0
+MGP_B4__S__1,MGP_B4,S,1,1,R2016,187,hcd:pc_MGP_B4_S_1,MGP_B4__S,4F,one record per face; whether the four face records describe one physical stone is not established,target,0.2928,target,0.307
+MGP_B4__W__1,MGP_B4,W,1,1,R2016,186,hcd:pc_MGP_B4_W_1,MGP_B4__W,4F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_B5__E__1,MGP_B5,E,1,1,R2016,185,hcd:pc_MGP_B5_E_1,MGP_B5__E,5F,one record per face; whether the four face records describe one physical stone is not established,target,0.1976,context,0.0
+MGP_B5__N__1,MGP_B5,N,1,1,R2016,188,hcd:pc_MGP_B5_N_1,MGP_B5__N,5F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,none,0.0
+MGP_B5__S__1,MGP_B5,S,1,1,R2016,187,hcd:pc_MGP_B5_S_1,MGP_B5__S,5F,one record per face; whether the four face records describe one physical stone is not established,target,0.1976,target,0.2158
+MGP_B5__W__1,MGP_B5,W,1,1,R2016,186,hcd:pc_MGP_B5_W_1,MGP_B5__W,5F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_BS1__E__1,MGP_BS1,E,1,2,R2016,185,hcd:pc_MGP_BS1_E_1,MGP_BS1__E,base,face-piece record; physical stone not identified,stable,0.1479,stable,0.0
+MGP_BS1__E__2,MGP_BS1,E,2,2,R2016,185,hcd:pc_MGP_BS1_E_2,MGP_BS1__E,base,face-piece record; physical stone not identified,stable,0.1479,none,0.0
+MGP_BS1__N__1,MGP_BS1,N,1,2,R2016,188,hcd:pc_MGP_BS1_N_1,MGP_BS1__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_BS1__N__2,MGP_BS1,N,2,2,R2016,188,hcd:pc_MGP_BS1_N_2,MGP_BS1__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_BS1__S__1,MGP_BS1,S,1,2,R2016,187,hcd:pc_MGP_BS1_S_1,MGP_BS1__S,base,face-piece record; physical stone not identified,stable,0.1479,stable,0.1521
+MGP_BS1__S__2,MGP_BS1,S,2,2,R2016,187,hcd:pc_MGP_BS1_S_2,MGP_BS1__S,base,face-piece record; physical stone not identified,stable,0.1479,stable,0.1521
+MGP_BS1__W__1,MGP_BS1,W,1,2,R2016,186,hcd:pc_MGP_BS1_W_1,MGP_BS1__W,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_BS1__W__2,MGP_BS1,W,2,2,R2016,186,hcd:pc_MGP_BS1_W_2,MGP_BS1__W,base,face-piece record; physical stone not identified,none,0.0,stable,0.0
+MGP_BS2__E__1,MGP_BS2,E,1,1,R2016,185,hcd:pc_MGP_BS2_E_1,MGP_BS2__E,base,one record per face; whether the four face records describe one physical stone is not established,stable,0.1094,stable,0.0
+MGP_BS2__N__1,MGP_BS2,N,1,1,R2016,188,hcd:pc_MGP_BS2_N_1,MGP_BS2__N,base,one record per face; whether the four face records describe one physical stone is not established,none,0.0,none,0.0
+MGP_BS2__S__1,MGP_BS2,S,1,1,R2016,187,hcd:pc_MGP_BS2_S_1,MGP_BS2__S,base,one record per face; whether the four face records describe one physical stone is not established,stable,0.1089,stable,0.1127
+MGP_BS2__W__1,MGP_BS2,W,1,1,R2016,186,hcd:pc_MGP_BS2_W_1,MGP_BS2__W,base,one record per face; whether the four face records describe one physical stone is not established,none,0.0,stable,0.0
+MGP_GB__E__1,MGP_GB,E,1,2,R2016,185,hcd:pc_MGP_GB_E_1,MGP_GB__E,base,face-piece record; physical stone not identified,stable,0.2134,stable,0.0
+MGP_GB__E__2,MGP_GB,E,2,2,R2016,185,hcd:pc_MGP_GB_E_2,MGP_GB__E,base,face-piece record; physical stone not identified,stable,0.2226,none,0.0
+MGP_GB__N__1,MGP_GB,N,1,3,R2016,188,hcd:pc_MGP_GB_N_1,MGP_GB__N,base,face-piece record; physical stone not identified,stable,0.0,none,0.0
+MGP_GB__N__2,MGP_GB,N,2,3,R2016,188,hcd:pc_MGP_GB_N_2,MGP_GB__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_GB__N__3,MGP_GB,N,3,3,R2016,188,hcd:pc_MGP_GB_N_3,MGP_GB__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_GB__S__1,MGP_GB,S,1,3,R2016,187,hcd:pc_MGP_GB_S_1,MGP_GB__S,base,face-piece record; physical stone not identified,stable,0.1455,stable,0.1459
+MGP_GB__S__2,MGP_GB,S,2,3,R2016,187,hcd:pc_MGP_GB_S_2,MGP_GB__S,base,face-piece record; physical stone not identified,stable,0.1363,stable,0.1368
+MGP_GB__S__3,MGP_GB,S,3,3,R2016,187,hcd:pc_MGP_GB_S_3,MGP_GB__S,base,face-piece record; physical stone not identified,stable,0.1448,stable,0.1459
+MGP_GB__W__1,MGP_GB,W,1,2,R2016,186,hcd:pc_MGP_GB_W_1,MGP_GB__W,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_GB__W__2,MGP_GB,W,2,2,R2016,186,hcd:pc_MGP_GB_W_2,MGP_GB__W,base,face-piece record; physical stone not identified,stable,0.0,stable,0.0
+MGP_LBC__E__1,MGP_LBC,E,1,2,R2016,185,hcd:pc_MGP_LBC_E_1,MGP_LBC__E,base,face-piece record; physical stone not identified,stable,0.2322,stable,0.0
+MGP_LBC__E__2,MGP_LBC,E,2,2,R2016,185,hcd:pc_MGP_LBC_E_2,MGP_LBC__E,base,face-piece record; physical stone not identified,stable,0.2322,none,0.0
+MGP_LBC__N__1,MGP_LBC,N,1,4,R2016,188,hcd:pc_MGP_LBC_N_1,MGP_LBC__N,base,face-piece record; physical stone not identified,stable,0.0,none,0.0
+MGP_LBC__N__2,MGP_LBC,N,2,4,R2016,188,hcd:pc_MGP_LBC_N_2,MGP_LBC__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBC__N__3,MGP_LBC,N,3,4,R2016,188,hcd:pc_MGP_LBC_N_3,MGP_LBC__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBC__N__4,MGP_LBC,N,4,4,R2016,188,hcd:pc_MGP_LBC_N_4,MGP_LBC__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBC__S__1,MGP_LBC,S,1,2,R2016,187,hcd:pc_MGP_LBC_S_1,MGP_LBC__S,base,face-piece record; physical stone not identified,stable,0.2322,stable,0.2322
+MGP_LBC__S__2,MGP_LBC,S,2,2,R2016,187,hcd:pc_MGP_LBC_S_2,MGP_LBC__S,base,face-piece record; physical stone not identified,stable,0.2322,stable,0.2322
+MGP_LBC__W__1,MGP_LBC,W,1,2,R2016,186,hcd:pc_MGP_LBC_W_1,MGP_LBC__W,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBC__W__2,MGP_LBC,W,2,2,R2016,186,hcd:pc_MGP_LBC_W_2,MGP_LBC__W,base,face-piece record; physical stone not identified,stable,0.0,stable,0.0
+MGP_LBD__E__1,MGP_LBD,E,1,4,R2016,185,hcd:pc_MGP_LBD_E_1,MGP_LBD__E,base,face-piece record; physical stone not identified,stable,0.1286,stable,0.0
+MGP_LBD__E__2,MGP_LBD,E,2,4,R2016,185,hcd:pc_MGP_LBD_E_2,MGP_LBD__E,base,face-piece record; physical stone not identified,stable,0.1286,none,0.0
+MGP_LBD__E__3,MGP_LBD,E,3,4,R2016,185,hcd:pc_MGP_LBD_E_3,MGP_LBD__E,base,face-piece record; physical stone not identified,stable,0.1286,none,0.0
+MGP_LBD__E__4,MGP_LBD,E,4,4,R2016,185,hcd:pc_MGP_LBD_E_4,MGP_LBD__E,base,face-piece record; physical stone not identified,stable,0.1286,none,0.0
+MGP_LBD__N__1,MGP_LBD,N,1,3,R2016,188,hcd:pc_MGP_LBD_N_1,MGP_LBD__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBD__N__2,MGP_LBD,N,2,3,R2016,188,hcd:pc_MGP_LBD_N_2,MGP_LBD__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBD__N__3,MGP_LBD,N,3,3,R2016,188,hcd:pc_MGP_LBD_N_3,MGP_LBD__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBD__S__1,MGP_LBD,S,1,3,R2016,187,hcd:pc_MGP_LBD_S_1,MGP_LBD__S,base,face-piece record; physical stone not identified,stable,0.1734,stable,0.1734
+MGP_LBD__S__2,MGP_LBD,S,2,3,R2016,187,hcd:pc_MGP_LBD_S_2,MGP_LBD__S,base,face-piece record; physical stone not identified,stable,0.1734,stable,0.1734
+MGP_LBD__S__3,MGP_LBD,S,3,3,R2016,187,hcd:pc_MGP_LBD_S_3,MGP_LBD__S,base,face-piece record; physical stone not identified,stable,0.1734,stable,0.1734
+MGP_LBD__W__1,MGP_LBD,W,1,4,R2016,186,hcd:pc_MGP_LBD_W_1,MGP_LBD__W,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBD__W__2,MGP_LBD,W,2,4,R2016,186,hcd:pc_MGP_LBD_W_2,MGP_LBD__W,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBD__W__3,MGP_LBD,W,3,4,R2016,186,hcd:pc_MGP_LBD_W_3,MGP_LBD__W,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBD__W__4,MGP_LBD,W,4,4,R2016,186,hcd:pc_MGP_LBD_W_4,MGP_LBD__W,base,face-piece record; physical stone not identified,none,0.0,stable,0.0
+MGP_LBF__E__1,MGP_LBF,E,1,3,R2016,185,hcd:pc_MGP_LBF_E_1,MGP_LBF__E,base,face-piece record; physical stone not identified,stable,0.1588,stable,0.0
+MGP_LBF__E__2,MGP_LBF,E,2,3,R2016,185,hcd:pc_MGP_LBF_E_2,MGP_LBF__E,base,face-piece record; physical stone not identified,stable,0.1588,none,0.0
+MGP_LBF__E__3,MGP_LBF,E,3,3,R2016,185,hcd:pc_MGP_LBF_E_3,MGP_LBF__E,base,face-piece record; physical stone not identified,stable,0.1588,none,0.0
+MGP_LBF__N__1,MGP_LBF,N,1,3,R2016,188,hcd:pc_MGP_LBF_N_1,MGP_LBF__N,base,face-piece record; physical stone not identified,stable,0.0,none,0.0
+MGP_LBF__N__2,MGP_LBF,N,2,3,R2016,188,hcd:pc_MGP_LBF_N_2,MGP_LBF__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBF__N__3,MGP_LBF,N,3,3,R2016,188,hcd:pc_MGP_LBF_N_3,MGP_LBF__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBF__S__1,MGP_LBF,S,1,3,R2016,187,hcd:pc_MGP_LBF_S_1,MGP_LBF__S,base,face-piece record; physical stone not identified,stable,0.1588,stable,0.1588
+MGP_LBF__S__2,MGP_LBF,S,2,3,R2016,187,hcd:pc_MGP_LBF_S_2,MGP_LBF__S,base,face-piece record; physical stone not identified,stable,0.1588,stable,0.1588
+MGP_LBF__S__3,MGP_LBF,S,3,3,R2016,187,hcd:pc_MGP_LBF_S_3,MGP_LBF__S,base,face-piece record; physical stone not identified,stable,0.1588,stable,0.1588
+MGP_LBF__W__1,MGP_LBF,W,1,3,R2016,186,hcd:pc_MGP_LBF_W_1,MGP_LBF__W,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBF__W__2,MGP_LBF,W,2,3,R2016,186,hcd:pc_MGP_LBF_W_2,MGP_LBF__W,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_LBF__W__3,MGP_LBF,W,3,3,R2016,186,hcd:pc_MGP_LBF_W_3,MGP_LBF__W,base,face-piece record; physical stone not identified,stable,0.0,stable,0.0
+MGP_NB__E__1,MGP_NB,E,1,1,R2016,185,hcd:pc_MGP_NB_E_1,MGP_NB__E,NB,one record per face; whether the four face records describe one physical stone is not established,context,0.1041,context,0.0
+MGP_NB__N__1,MGP_NB,N,1,1,R2016,188,hcd:pc_MGP_NB_N_1,MGP_NB__N,NB,one record per face; whether the four face records describe one physical stone is not established,context,0.0,none,0.0
+MGP_NB__S__1,MGP_NB,S,1,1,R2016,187,hcd:pc_MGP_NB_S_1,MGP_NB__S,NB,one record per face; whether the four face records describe one physical stone is not established,context,0.1041,context,0.1075
+MGP_NB__W__1,MGP_NB,W,1,1,R2016,186,hcd:pc_MGP_NB_W_1,MGP_NB__W,NB,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_R1__E__1,MGP_R1,E,1,1,R2016,185,hcd:pc_MGP_R1_E_1,MGP_R1__E,1F,one record per face; whether the four face records describe one physical stone is not established,target,0.1635,context,0.0
+MGP_R1__N__1,MGP_R1,N,1,1,R2016,188,hcd:pc_MGP_R1_N_1,MGP_R1__N,1F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_R1__S__1,MGP_R1,S,1,1,R2016,187,hcd:pc_MGP_R1_S_1,MGP_R1__S,1F,one record per face; whether the four face records describe one physical stone is not established,target,0.1635,target,0.1635
+MGP_R1__W__1,MGP_R1,W,1,1,R2016,186,hcd:pc_MGP_R1_W_1,MGP_R1__W,1F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_R2__E__1,MGP_R2,E,1,1,R2016,185,hcd:pc_MGP_R2_E_1,MGP_R2__E,2F,one record per face; whether the four face records describe one physical stone is not established,target,0.1335,context,0.0
+MGP_R2__N__1,MGP_R2,N,1,1,R2016,188,hcd:pc_MGP_R2_N_1,MGP_R2__N,2F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_R2__S__1,MGP_R2,S,1,1,R2016,187,hcd:pc_MGP_R2_S_1,MGP_R2__S,2F,one record per face; whether the four face records describe one physical stone is not established,target,0.1335,target,0.1335
+MGP_R2__W__1,MGP_R2,W,1,1,R2016,186,hcd:pc_MGP_R2_W_1,MGP_R2__W,2F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_R3__E__1,MGP_R3,E,1,1,R2016,185,hcd:pc_MGP_R3_E_1,MGP_R3__E,3F,one record per face; whether the four face records describe one physical stone is not established,target,0.1292,context,0.0
+MGP_R3__N__1,MGP_R3,N,1,1,R2016,188,hcd:pc_MGP_R3_N_1,MGP_R3__N,3F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_R3__S__1,MGP_R3,S,1,1,R2016,187,hcd:pc_MGP_R3_S_1,MGP_R3__S,3F,one record per face; whether the four face records describe one physical stone is not established,target,0.1292,target,0.1299
+MGP_R3__W__1,MGP_R3,W,1,1,R2016,186,hcd:pc_MGP_R3_W_1,MGP_R3__W,3F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_R4__E__1,MGP_R4,E,1,1,R2016,185,hcd:pc_MGP_R4_E_1,MGP_R4__E,4F,one record per face; whether the four face records describe one physical stone is not established,target,0.1257,context,0.0
+MGP_R4__N__1,MGP_R4,N,1,1,R2016,188,hcd:pc_MGP_R4_N_1,MGP_R4__N,4F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_R4__S__1,MGP_R4,S,1,1,R2016,187,hcd:pc_MGP_R4_S_1,MGP_R4__S,4F,one record per face; whether the four face records describe one physical stone is not established,target,0.1257,target,0.1295
+MGP_R4__W__1,MGP_R4,W,1,1,R2016,186,hcd:pc_MGP_R4_W_1,MGP_R4__W,4F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_R5__E__1,MGP_R5,E,1,1,R2016,185,hcd:pc_MGP_R5_E_1,MGP_R5__E,5F,one record per face; whether the four face records describe one physical stone is not established,target,0.2005,context,0.0
+MGP_R5__N__1,MGP_R5,N,1,1,R2016,188,hcd:pc_MGP_R5_N_1,MGP_R5__N,5F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,none,0.0
+MGP_R5__S__1,MGP_R5,S,1,1,R2016,187,hcd:pc_MGP_R5_S_1,MGP_R5__S,5F,one record per face; whether the four face records describe one physical stone is not established,target,0.2005,target,0.2005
+MGP_R5__W__1,MGP_R5,W,1,1,R2016,186,hcd:pc_MGP_R5_W_1,MGP_R5__W,5F,one record per face; whether the four face records describe one physical stone is not established,context,0.0,context,0.0
+MGP_UBC__E__1,MGP_UBC,E,1,2,R2016,185,hcd:pc_MGP_UBC_E_1,MGP_UBC__E,base,face-piece record; physical stone not identified,stable,0.2383,stable,0.0
+MGP_UBC__E__2,MGP_UBC,E,2,2,R2016,185,hcd:pc_MGP_UBC_E_2,MGP_UBC__E,base,face-piece record; physical stone not identified,stable,0.2383,none,0.0
+MGP_UBC__N__1,MGP_UBC,N,1,2,R2016,188,hcd:pc_MGP_UBC_N_1,MGP_UBC__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_UBC__N__2,MGP_UBC,N,2,2,R2016,188,hcd:pc_MGP_UBC_N_2,MGP_UBC__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_UBC__S__1,MGP_UBC,S,1,2,R2016,187,hcd:pc_MGP_UBC_S_1,MGP_UBC__S,base,face-piece record; physical stone not identified,stable,0.2383,stable,0.2383
+MGP_UBC__S__2,MGP_UBC,S,2,2,R2016,187,hcd:pc_MGP_UBC_S_2,MGP_UBC__S,base,face-piece record; physical stone not identified,stable,0.2383,stable,0.2383
+MGP_UBC__W__1,MGP_UBC,W,1,2,R2016,186,hcd:pc_MGP_UBC_W_1,MGP_UBC__W,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_UBC__W__2,MGP_UBC,W,2,2,R2016,186,hcd:pc_MGP_UBC_W_2,MGP_UBC__W,base,face-piece record; physical stone not identified,none,0.0,stable,0.0
+MGP_UBD__E__1,MGP_UBD,E,1,3,R2016,185,hcd:pc_MGP_UBD_E_1,MGP_UBD__E,base,corner piece; may be the same physical stone as the adjacent face's corner piece,holdout,0.1945,context,0.0
+MGP_UBD__E__2,MGP_UBD,E,2,3,R2016,185,hcd:pc_MGP_UBD_E_2,MGP_UBD__E,base,face-piece record; physical stone not identified,holdout,0.4107,none,0.0
+MGP_UBD__E__3,MGP_UBD,E,3,3,R2016,185,hcd:pc_MGP_UBD_E_3,MGP_UBD__E,base,corner piece; may be the same physical stone as the adjacent face's corner piece,holdout,0.1809,none,0.0
+MGP_UBD__N__1,MGP_UBD,N,1,3,R2016,188,hcd:pc_MGP_UBD_N_1,MGP_UBD__N,base,corner piece; may be the same physical stone as the adjacent face's corner piece,context,0.0,none,0.0
+MGP_UBD__N__2,MGP_UBD,N,2,3,R2016,188,hcd:pc_MGP_UBD_N_2,MGP_UBD__N,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_UBD__N__3,MGP_UBD,N,3,3,R2016,188,hcd:pc_MGP_UBD_N_3,MGP_UBD__N,base,corner piece; may be the same physical stone as the adjacent face's corner piece,none,0.0,none,0.0
+MGP_UBD__S__1,MGP_UBD,S,1,3,R2016,187,hcd:pc_MGP_UBD_S_1,MGP_UBD__S,base,corner piece; may be the same physical stone as the adjacent face's corner piece,holdout,0.2031,holdout,0.2133
+MGP_UBD__S__2,MGP_UBD,S,2,3,R2016,187,hcd:pc_MGP_UBD_S_2,MGP_UBD__S,base,face-piece record; physical stone not identified,holdout,0.4107,holdout,0.4107
+MGP_UBD__S__3,MGP_UBD,S,3,3,R2016,187,hcd:pc_MGP_UBD_S_3,MGP_UBD__S,base,corner piece; may be the same physical stone as the adjacent face's corner piece,holdout,0.169,holdout,0.186
+MGP_UBD__W__1,MGP_UBD,W,1,3,R2016,186,hcd:pc_MGP_UBD_W_1,MGP_UBD__W,base,corner piece; may be the same physical stone as the adjacent face's corner piece,context,0.0,none,0.0
+MGP_UBD__W__2,MGP_UBD,W,2,3,R2016,186,hcd:pc_MGP_UBD_W_2,MGP_UBD__W,base,face-piece record; physical stone not identified,none,0.0,none,0.0
+MGP_UBD__W__3,MGP_UBD,W,3,3,R2016,186,hcd:pc_MGP_UBD_W_3,MGP_UBD__W,base,corner piece; may be the same physical stone as the adjacent face's corner piece,none,0.0,none,0.0

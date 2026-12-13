@@ -85,7 +85,8 @@ def _system(method, Pc, q, nq, c):
     return J.transpose(0, 2, 1), (Pc - q)               # (n, 6, 3), (n, 3)
 
 
-def icp(src, tgt, tgt_normals, method, cfg, tgt_tree=None, block_m=None, draws=0, rng=None):
+def icp(src, tgt, tgt_normals, method, cfg, tgt_tree=None, block_m=None, draws=0, rng=None, solver="solve"):
+    """solver='lstsq' gives the minimum-norm update for rank-deficient geometry (analytic controls only)."""
     rc = cfg["registration"]
     tree = tgt_tree or cKDTree(tgt)
     c = tgt.mean(0)
@@ -106,7 +107,10 @@ def icp(src, tgt, tgt_normals, method, cfg, tgt_tree=None, block_m=None, draws=0
         else:
             A = np.hstack([np.cross(P - c, nq), nq])
             r = np.einsum("ij,ij->i", P - q, nq)
-            xi = -np.linalg.solve(A.T @ A, A.T @ r)
+            if solver == "lstsq":
+                xi = -np.linalg.lstsq(A.T @ A, A.T @ r, rcond=1e-10)[0]
+            else:
+                xi = -np.linalg.solve(A.T @ A, A.T @ r)
             Ri = rodrigues(xi[:3])
             R, t = Ri @ R, Ri @ (t - c) + c + xi[3:]
             dw, dt = np.linalg.norm(xi[:3]), np.linalg.norm(xi[3:])

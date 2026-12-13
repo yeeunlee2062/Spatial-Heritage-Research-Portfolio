@@ -1,0 +1,32 @@
+# Experiment C: claim templates and corruption types, fixed before the claims were scored.
+# Instances are generated deterministically by src/benchmark_claims.py from the records extract
+# and from the test-split estimates of the primary configuration selected below.
+version: "1.0.0"
+split_rule: "face E and odd-indexed members/levels -> dev; face S and even-indexed -> test"
+synthetic_runs:                 # test split, primary method and mask
+  method: point_to_plane
+  mask: stable
+  seed: 2000
+  noise_mm: 2.0
+  density: 1.0
+  occlusion: [0.0, 0.3]
+  shift_mm: [0, 2, 5, 10]
+synthetic_elements: [MGP_B1__S__1, MGP_B1__E__1, MGP_B3__S__1, MGP_B3__E__1, MGP_R2__S__1, MGP_R2__E__1, MGP_R4__S__1, MGP_R4__E__1]
+damage_elements: [B1, B2, B3, B4, B5]
+damage_terms: [exfoliation, black_crust, biological, spalling, crack]
+dimension_members: [UBD, B1, LBD, R1, LBC, B3]
+storey_levels: [1F, 2F, 3F, 4F, 5F, NB]
+exposure_metric: IRR
+cause_elements: [MGP_B1__S__1, MGP_B2__E__1, MGP_B4__S__1, MGP_B5__E__1]
+corruptions:
+  wrong_element: claim cites evidence of another element
+  epoch_mismatch: claim epoch differs from the evidence epoch, or a synthetic epoch is given a historical date
+  unit_mismatch: value expressed in a unit that does not match the evidence
+  indirect_source_only: claim supported only by an analogy from a neighbouring element
+  below_lod_as_zero: a non-detection asserted as zero change
+  vector_without_geometry: a 3D displacement vector claimed from a normal-only observation
+  modelled_as_measured: modelled or synthetic evidence presented as a measurement
+  missing_conflict: a value with a registered documentary conflict asserted without acknowledging it
+  difference_as_measured: the difference of two records presented as a measured change
+  causal_overreach: an association or record presented as a cause
+  intervention_overreach: a record presented as a need for intervention rather than a hypothesis for inspection

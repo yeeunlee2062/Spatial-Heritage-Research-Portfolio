@@ -1,0 +1,9 @@
+# CQ6 Do documentary values and new estimates coexist for the same element without overwriting?
+PREFIX tseu: <https://w3id.org/tse-u/ns#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?element ?doc ?page ?docvalue ?run ?estimate WHERE {
+  ?d a tseu:DocumentaryAssertion ; tseu:aboutElement ?el ; tseu:sourceDocument ?doc ; tseu:page ?page ;
+     tseu:assertionType "damage_ratio:black_crust" ; tseu:valuePercent ?docvalue .
+  ?e a tseu:DisplacementEstimate ; tseu:aboutElement ?el ; tseu:estimateMm ?estimate ; prov:wasGeneratedBy/prov:used/tseu:runId ?run .
+  ?el tseu:canonicalId ?element . FILTER (?element = "MGP_B1__S__1") } ORDER BY ?run

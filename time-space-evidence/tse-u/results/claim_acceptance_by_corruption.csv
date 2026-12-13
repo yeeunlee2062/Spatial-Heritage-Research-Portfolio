@@ -1,0 +1,12 @@
+corruption,C0,C1,C2
+below_lod_as_zero,1.000,1.000,0.000
+causal_overreach,1.000,1.000,0.000
+difference_as_measured,1.000,0.000,0.000
+epoch_mismatch,1.000,0.000,0.000
+indirect_source_only,1.000,0.000,0.000
+intervention_overreach,1.000,1.000,0.000
+missing_conflict,1.000,1.000,0.000
+modelled_as_measured,1.000,1.000,0.000
+unit_mismatch,1.000,0.000,0.000
+vector_without_geometry,1.000,1.000,0.000
+wrong_element,1.000,0.000,0.000

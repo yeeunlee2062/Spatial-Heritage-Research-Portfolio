@@ -1,0 +1,5 @@
+# CQ5 How many records come from synthetic, measured or documentary sources?
+PREFIX tseu: <https://w3id.org/tse-u/ns#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?type (COUNT(DISTINCT ?x) AS ?n) WHERE { ?x tseu:sourceType ?type . } GROUP BY ?type ORDER BY ?type
